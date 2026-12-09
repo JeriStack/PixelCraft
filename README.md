@@ -24,13 +24,36 @@ Responsive W3Schools learner dashboard and landing experience — **1st Place** 
 
 ## Features
 
-| Area | Highlights |
-| :--- | :--- |
-| **Theme & Accessibility** | Dark/Light mode via CSS custom properties, `localStorage` persistence, `<meta name="theme-color">` sync, skip-to-content link, and WCAG AA contrast. |
-| **Navigation & Search** | Accessible mega-dropdowns, profile & overflow popovers, slide-in mobile drawer (`<980px`), scrollable language bar with smart arrows, and live keyboard-navigable search (`<mark>` highlights). |
-| **Interactive Code Playground** | Language switcher (`HTML`, `CSS`, `JavaScript`, `Python`, `SQL`), one-click **Copy Code**, and a sandboxed *Try it Yourself* live preview modal (`Ctrl/Cmd + Enter` to run). |
-| **Dashboard & Sections** | Progress & XP/streak overview, Adventure App phone mockup, All Languages grid, inline SVG Certificate card, Spaces split editor (`index.html` / `style.css` tabs), Practice launcher, and animated walking Lynx banner. |
-| **Architecture & Stack** | Semantic HTML5, modular CSS3 (14 partials, responsive down to `360px`), 6 scoped ES6 IIFE modules (`defer`), Google Fonts (`Source Sans Pro`), Font Awesome 6, and Open Graph / Twitter metadata. |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Area</th>
+      <th align="left">Highlights</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>Theme &amp; Accessibility</strong></td>
+      <td align="justify">Dark/Light mode via CSS custom properties, <code>localStorage</code> persistence, <code>&lt;meta name="theme-color"&gt;</code> sync, skip-to-content link, and WCAG AA contrast.</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Navigation &amp; Search</strong></td>
+      <td align="justify">Accessible mega-dropdowns, profile &amp; overflow popovers, slide-in mobile drawer (<code>&lt;980px</code>), scrollable language bar with smart arrows, and live keyboard-navigable search (<code>&lt;mark&gt;</code> highlights).</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Interactive Code Playground</strong></td>
+      <td align="justify">Language switcher (<code>HTML</code>, <code>CSS</code>, <code>JavaScript</code>, <code>Python</code>, <code>SQL</code>), one-click <strong>Copy Code</strong>, and a sandboxed <em>Try it Yourself</em> live preview modal (<code>Ctrl/Cmd + Enter</code> to run).</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Dashboard &amp; Sections</strong></td>
+      <td align="justify">Progress &amp; XP/streak overview, Adventure App phone mockup, All Languages grid, inline SVG Certificate card, Spaces split editor (<code>index.html</code> / <code>style.css</code> tabs), Practice launcher, and animated walking Lynx banner.</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Architecture &amp; Stack</strong></td>
+      <td align="justify">Semantic HTML5, modular CSS3 (14 partials, responsive down to <code>360px</code>), 6 scoped ES6 IIFE modules (<code>defer</code>), Google Fonts (<code>Source Sans Pro</code>), Font Awesome 6, and Open Graph / Twitter metadata.</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Structure
 
