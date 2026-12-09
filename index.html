@@ -4,6 +4,41 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>W3Schools Dashboard Clone | PixelCraft Challenge</title>
+    <meta
+      name="description"
+      content="PixelCraft — 1st Place Winning W3Schools Dashboard &amp; Landing Page clone built with semantic HTML5, modular CSS3, and vanilla JavaScript. Features dark/light mode, live code playground, interactive tutorials, and Adventure Mode."
+    />
+    <meta
+      name="keywords"
+      content="W3Schools clone, PixelCraft, HTML, CSS, JavaScript, Python, SQL, coding tutorials, interactive code editor, web development"
+    />
+    <meta name="author" content="Jeril Mark" />
+    <meta name="theme-color" content="#0d1721" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PixelCraft — W3Schools Clone" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:title"
+      content="W3Schools Dashboard Clone | PixelCraft Challenge"
+    />
+    <meta
+      property="og:description"
+      content="Responsive W3Schools learner dashboard and landing page recreation with live Try it Yourself preview, dark/light theme persistence, interactive navigation, and Adventure Mode."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="W3Schools Dashboard Clone | PixelCraft Challenge"
+    />
+    <meta
+      name="twitter:description"
+      content="1st Place Winning PixelCraft Challenge entry: pure HTML5, CSS3, and Vanilla JS W3Schools clone with live code playground."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2304AA6D'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='28' font-weight='900' fill='%23FFFFFF' text-anchor='middle'%3EW3%3C/text%3E%3C/svg%3E"
+    />
     <link rel="stylesheet" href="src/styles/main.css" />
     <link
       href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap"
@@ -14,51 +49,110 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
   </head>
-  <body>
+  <body id="top">
+    <a href="#dashboard" class="skip-link">Skip to main content</a>
     <header class="top-nav">
       <!-- Desktop Nav -->
       <div class="nav-left desktop-flex">
-        <a href="#" class="logo">
+        <a href="#top" class="logo" aria-label="W3Schools Home">
           <img
             src="https://upload.wikimedia.org/wikipedia/commons/a/a0/W3Schools_logo.svg"
             alt="W3Schools Logo"
           />
         </a>
-        <a href="#">Tutorials <i class="fa fa-caret-down"></i></a>
-        <a href="#">References <i class="fa fa-caret-down"></i></a>
-        <a href="#">Exercises <i class="fa fa-caret-down"></i></a>
-        <a href="#">Certificates <i class="fa fa-caret-down"></i></a>
+        <a
+          href="#learn"
+          class="nav-dropdown-trigger"
+          data-menu="tutorials"
+          aria-expanded="false"
+          aria-haspopup="true"
+          aria-controls="nav-dropdown-panel"
+          >Tutorials <i class="fa fa-caret-down" aria-hidden="true"></i
+        ></a>
+        <a
+          href="#languages"
+          class="nav-dropdown-trigger"
+          data-menu="references"
+          aria-expanded="false"
+          aria-haspopup="true"
+          aria-controls="nav-dropdown-panel"
+          >References <i class="fa fa-caret-down" aria-hidden="true"></i
+        ></a>
+        <a
+          href="#practice"
+          class="nav-dropdown-trigger"
+          data-menu="exercises"
+          aria-expanded="false"
+          aria-haspopup="true"
+          aria-controls="nav-dropdown-panel"
+          >Exercises <i class="fa fa-caret-down" aria-hidden="true"></i
+        ></a>
+        <a
+          href="#certificates"
+          class="nav-dropdown-trigger"
+          data-menu="certificates"
+          aria-expanded="false"
+          aria-haspopup="true"
+          aria-controls="nav-dropdown-panel"
+          >Certificates <i class="fa fa-caret-down" aria-hidden="true"></i
+        ></a>
       </div>
 
       <div class="nav-center desktop-flex">
-        <div class="search-bar">
+        <div class="search-bar" id="desktop-search-bar">
           <input
             type="text"
+            id="desktop-search-input"
             placeholder="Search..."
             aria-label="Search tutorials"
+            role="combobox"
+            aria-autocomplete="list"
+            aria-expanded="false"
+            aria-controls="desktop-search-results"
+            autocomplete="off"
           />
+          <button
+            type="button"
+            class="search-clear-btn"
+            id="desktop-search-clear"
+            aria-label="Clear search"
+            hidden
+          >
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+          </button>
           <i class="fa fa-search" aria-hidden="true"></i>
+          <div
+            class="search-results-dropdown"
+            id="desktop-search-results"
+            role="listbox"
+            aria-label="Search results"
+            hidden
+          ></div>
         </div>
         <a
-          href="#"
+          href="#top"
           class="theme-toggle"
           aria-label="Toggle color theme"
           aria-pressed="false"
           title="Toggle color theme"
-          ><i class="fa-solid fa-circle-half-stroke"></i
+          ><i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i
         ></a>
         <a
-          href="#"
+          href="#spaces"
           class="more-options-toggle"
+          id="more-options-toggle"
           aria-label="More options"
+          aria-haspopup="true"
+          aria-expanded="false"
+          aria-controls="more-options-popover"
           title="More options"
-          ><i class="fa-solid fa-ellipsis-vertical"></i
+          ><i class="fa-solid fa-ellipsis-vertical" aria-hidden="true"></i
         ></a>
       </div>
 
       <div class="nav-right desktop-flex">
-        <a href="#" class="nav-link">Spaces</a>
-        <a href="#" class="nav-link">Upgrade</a>
+        <a href="#spaces" class="nav-link">Spaces</a>
+        <a href="#certificates" class="nav-link">Upgrade</a>
         <a href="#adventure-app" class="app-promo-pill">
           <img
             src="https://pathfinder.w3schools.com/pathfinder/league/assets/images/companion/base/base_lynx.svg"
@@ -70,13 +164,22 @@
           </span>
           <span class="badge new">NEW</span>
         </a>
-        <a href="#" class="paid-courses-btn">Paid Courses</a>
-        <div class="profile-avatar">
+        <a href="#certificates" class="paid-courses-btn">Paid Courses</a>
+        <div
+          class="profile-avatar"
+          id="desktop-profile-toggle"
+          role="button"
+          tabindex="0"
+          aria-label="Learner profile menu"
+          aria-haspopup="true"
+          aria-expanded="false"
+          aria-controls="profile-popover"
+        >
           <img
             src="https://pathfinder.w3schools.com/pathfinder/league/assets/images/companion/base/base_lynx.svg"
             alt="Profile"
           />
-          <span class="avatar-caret-wrapper">
+          <span class="avatar-caret-wrapper" aria-hidden="true">
             <i class="fa fa-angle-down"></i>
           </span>
         </div>
@@ -85,41 +188,71 @@
       <!-- Mobile Nav -->
       <div class="mobile-nav">
         <div class="mobile-nav-left">
-          <a href="#" class="logo">
+          <a href="#top" class="logo" aria-label="W3Schools Home">
             <img
               src="https://upload.wikimedia.org/wikipedia/commons/a/a0/W3Schools_logo.svg"
               alt="W3Schools Logo"
             />
           </a>
-          <a href="#" class="mobile-icon" aria-label="Menu"
-            ><i class="fa fa-bars"></i
-          ></a>
-          <a href="#" class="mobile-icon" aria-label="Search"
-            ><i class="fa fa-search"></i
+          <a
+            href="#mobile-nav-drawer"
+            class="mobile-icon"
+            id="mobile-menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+            ><i class="fa fa-bars" aria-hidden="true"></i
           ></a>
           <a
-            href="#"
+            href="#mobile-search-panel"
+            class="mobile-icon"
+            id="mobile-search-toggle"
+            aria-label="Toggle search"
+            aria-expanded="false"
+            aria-controls="mobile-search-panel"
+            ><i class="fa fa-search" aria-hidden="true"></i
+          ></a>
+          <a
+            href="#top"
             class="mobile-icon theme-toggle"
             aria-label="Toggle color theme"
             aria-pressed="false"
             title="Toggle color theme"
-            ><i class="fa-solid fa-circle-half-stroke"></i
+            ><i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i
           ></a>
         </div>
         <div class="mobile-nav-right">
-          <a href="#" class="mobile-promo">
+          <a
+            href="#adventure-app"
+            class="mobile-promo"
+            aria-label="W3Schools Adventure App"
+          >
             <img
               src="https://pathfinder.w3schools.com/pathfinder/league/assets/images/companion/base/base_lynx.svg"
               alt="Promo"
             />
           </a>
-          <a href="#" class="mobile-user-btn"><i class="fa fa-user"></i></a>
-          <div class="profile-avatar">
+          <a
+            href="#dashboard"
+            class="mobile-user-btn"
+            aria-label="Go to dashboard"
+            ><i class="fa fa-user" aria-hidden="true"></i
+          ></a>
+          <div
+            class="profile-avatar"
+            id="mobile-profile-toggle"
+            role="button"
+            tabindex="0"
+            aria-label="Learner profile menu"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="profile-popover"
+          >
             <img
               src="https://www.w3schools.com/adventure/img/mascot-lynx.png"
               alt="Profile"
             />
-            <span class="avatar-caret-wrapper">
+            <span class="avatar-caret-wrapper" aria-hidden="true">
               <i class="fa fa-angle-down"></i>
             </span>
           </div>
@@ -127,55 +260,232 @@
       </div>
     </header>
 
-    <nav class="secondary-nav">
-      <div class="scroll-arrow left-arrow">
-        <i class="fa fa-angle-left"></i>
+    <!-- Interactive Navigation Overlays -->
+    <div class="nav-overlay-backdrop" id="nav-dropdown-backdrop" hidden></div>
+
+    <div
+      class="nav-dropdown-panel"
+      id="nav-dropdown-panel"
+      role="region"
+      aria-label="Navigation menu"
+      hidden
+    >
+      <div class="nav-dropdown-inner">
+        <div class="nav-dropdown-header">
+          <h2 class="nav-dropdown-title" id="nav-dropdown-title">Tutorials</h2>
+          <button
+            type="button"
+            class="nav-dropdown-close"
+            id="nav-dropdown-close"
+            aria-label="Close navigation menu"
+          >
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="nav-dropdown-grid" id="nav-dropdown-grid"></div>
+      </div>
+    </div>
+
+    <div
+      class="nav-popover"
+      id="more-options-popover"
+      role="menu"
+      aria-label="More options"
+      hidden
+    >
+      <a href="#spaces" class="nav-popover-item" role="menuitem">
+        <i class="fa-solid fa-desktop" aria-hidden="true"></i>
+        <span>W3Schools Spaces</span>
+      </a>
+      <a href="#practice" class="nav-popover-item" role="menuitem">
+        <i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i>
+        <span>Practice &amp; Quizzes</span>
+      </a>
+      <a href="#certificates" class="nav-popover-item" role="menuitem">
+        <i class="fa-solid fa-award" aria-hidden="true"></i>
+        <span>Get Certified</span>
+      </a>
+      <a href="#adventure-app" class="nav-popover-item" role="menuitem">
+        <i class="fa-solid fa-gamepad" aria-hidden="true"></i>
+        <span>Adventure App</span>
+      </a>
+      <button
+        type="button"
+        class="nav-popover-item"
+        id="popover-theme-btn"
+        role="menuitem"
+      >
+        <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>
+        <span>Switch Theme</span>
+      </button>
+    </div>
+
+    <div
+      class="nav-popover profile-popover"
+      id="profile-popover"
+      role="menu"
+      aria-label="Learner profile"
+      hidden
+    >
+      <div class="profile-popover-header">
+        <img
+          src="https://pathfinder.w3schools.com/pathfinder/league/assets/images/companion/base/base_lynx.svg"
+          alt=""
+        />
+        <div>
+          <strong>Jeril Mark</strong>
+          <span>50 XP &middot; 1 Day Streak</span>
+        </div>
+      </div>
+      <div class="profile-popover-divider"></div>
+      <a href="#dashboard" class="nav-popover-item" role="menuitem">
+        <i class="fa-solid fa-table-columns" aria-hidden="true"></i>
+        <span>My Dashboard</span>
+      </a>
+      <a href="#learn" class="nav-popover-item" role="menuitem">
+        <i class="fa-solid fa-code" aria-hidden="true"></i>
+        <span>Interactive Tutorials</span>
+      </a>
+      <a href="#spaces" class="nav-popover-item" role="menuitem">
+        <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+        <span>My Spaces</span>
+      </a>
+      <a href="#certificates" class="nav-popover-item" role="menuitem">
+        <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+        <span>My Certificates</span>
+      </a>
+    </div>
+
+    <!-- Mobile Search Panel -->
+    <div
+      class="mobile-search-panel"
+      id="mobile-search-panel"
+      role="search"
+      aria-label="Mobile search"
+      hidden
+    >
+      <div class="mobile-search-inner">
+        <div class="mobile-search-box">
+          <i class="fa fa-search" aria-hidden="true"></i>
+          <input
+            type="text"
+            id="mobile-search-input"
+            placeholder="Search tutorials, languages, tools..."
+            aria-label="Search tutorials"
+            role="combobox"
+            aria-autocomplete="list"
+            aria-expanded="false"
+            aria-controls="mobile-search-results"
+            autocomplete="off"
+          />
+          <button
+            type="button"
+            class="mobile-search-close"
+            id="mobile-search-close"
+            aria-label="Close search"
+          >
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div
+          class="search-results-dropdown mobile-search-results"
+          id="mobile-search-results"
+          role="listbox"
+          aria-label="Mobile search results"
+          hidden
+        ></div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop" hidden></div>
+    <aside
+      class="mobile-drawer"
+      id="mobile-nav-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Mobile navigation"
+      hidden
+    >
+      <div class="mobile-drawer-header">
+        <span class="mobile-drawer-brand">W3Schools Menu</span>
+        <button
+          type="button"
+          class="mobile-drawer-close"
+          id="mobile-drawer-close"
+          aria-label="Close navigation menu"
+        >
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="mobile-drawer-body" id="mobile-drawer-body"></div>
+      <div class="mobile-drawer-footer">
+        <a href="#spaces" class="mobile-drawer-cta">Try Spaces</a>
+        <a href="#certificates" class="mobile-drawer-cta secondary"
+          >Get Certified</a
+        >
+      </div>
+    </aside>
+
+    <nav class="secondary-nav" aria-label="Popular languages">
+      <div
+        class="scroll-arrow left-arrow"
+        role="button"
+        tabindex="0"
+        aria-label="Scroll languages left"
+      >
+        <i class="fa fa-angle-left" aria-hidden="true"></i>
       </div>
       <div class="nav-scroll">
-        <a href="#">HTML</a>
-        <a href="#">CSS</a>
-        <a href="#">JAVASCRIPT</a>
-        <a href="#">SQL</a>
-        <a href="#">PYTHON</a>
-        <a href="#">JAVA</a>
-        <a href="#">PHP</a>
-        <a href="#">C</a>
-        <a href="#">C++</a>
-        <a href="#">C#</a>
-        <a href="#">AWS</a>
-        <a href="#">W3.CSS</a>
-        <a href="#">HOW TO</a>
-        <a href="#">BOOTSTRAP</a>
-        <a href="#">REACT</a>
-        <a href="#">MYSQL</a>
-        <a href="#">JQUERY</a>
-        <a href="#">EXCEL</a>
-        <a href="#">XML</a>
-        <a href="#">DJANGO</a>
-        <a href="#">GO</a>
-        <a href="#">TYPESCRIPT</a>
-        <a href="#">NEXT.JS</a>
-        <a href="#">NODE.JS</a>
-        <a href="#">EXPRESS</a>
-        <a href="#">POSTGRESQL</a>
-        <a href="#">MONGODB</a>
-        <a href="#">TAILWIND CSS</a>
-        <a href="#">GIT</a>
-        <a href="#">DOCKER</a>
-        <a href="#">KUBERNETES</a>
-        <a href="#">GRAPHQL</a>
-        <a href="#">RUST</a>
-        <a href="#">KOTLIN</a>
-        <a href="#">SWIFT</a>
-        <a href="#">REDIS</a>
-        <a href="#">LINUX</a>
+        <a href="#learn" data-nav-lang="html">HTML</a>
+        <a href="#learn" data-nav-lang="css">CSS</a>
+        <a href="#learn" data-nav-lang="js">JAVASCRIPT</a>
+        <a href="#learn" data-nav-lang="sql">SQL</a>
+        <a href="#learn" data-nav-lang="python">PYTHON</a>
+        <a href="#lang-java" data-nav-lang="java">JAVA</a>
+        <a href="#lang-php" data-nav-lang="php">PHP</a>
+        <a href="#lang-c" data-nav-lang="c">C</a>
+        <a href="#lang-cpp" data-nav-lang="cpp">C++</a>
+        <a href="#lang-csharp" data-nav-lang="csharp">C#</a>
+        <a href="#languages" data-nav-lang="aws">AWS</a>
+        <a href="#languages" data-nav-lang="w3css">W3.CSS</a>
+        <a href="#learn" data-nav-lang="howto">HOW TO</a>
+        <a href="#languages" data-nav-lang="bootstrap">BOOTSTRAP</a>
+        <a href="#lang-react" data-nav-lang="react">REACT</a>
+        <a href="#lang-mysql" data-nav-lang="mysql">MYSQL</a>
+        <a href="#languages" data-nav-lang="jquery">JQUERY</a>
+        <a href="#lang-excel" data-nav-lang="excel">EXCEL</a>
+        <a href="#languages" data-nav-lang="xml">XML</a>
+        <a href="#languages" data-nav-lang="django">DJANGO</a>
+        <a href="#languages" data-nav-lang="go">GO</a>
+        <a href="#languages" data-nav-lang="typescript">TYPESCRIPT</a>
+        <a href="#languages" data-nav-lang="nextjs">NEXT.JS</a>
+        <a href="#languages" data-nav-lang="nodejs">NODE.JS</a>
+        <a href="#languages" data-nav-lang="express">EXPRESS</a>
+        <a href="#languages" data-nav-lang="postgresql">POSTGRESQL</a>
+        <a href="#languages" data-nav-lang="mongodb">MONGODB</a>
+        <a href="#languages" data-nav-lang="tailwind">TAILWIND CSS</a>
+        <a href="#languages" data-nav-lang="git">GIT</a>
+        <a href="#languages" data-nav-lang="docker">DOCKER</a>
+        <a href="#languages" data-nav-lang="kubernetes">KUBERNETES</a>
+        <a href="#languages" data-nav-lang="graphql">GRAPHQL</a>
+        <a href="#languages" data-nav-lang="rust">RUST</a>
+        <a href="#languages" data-nav-lang="kotlin">KOTLIN</a>
+        <a href="#languages" data-nav-lang="swift">SWIFT</a>
+        <a href="#languages" data-nav-lang="redis">REDIS</a>
+        <a href="#languages" data-nav-lang="linux">LINUX</a>
       </div>
-      <div class="scroll-arrow right-arrow">
-        <i class="fa fa-angle-right"></i>
+      <div
+        class="scroll-arrow right-arrow"
+        role="button"
+        tabindex="0"
+        aria-label="Scroll languages right"
+      >
+        <i class="fa fa-angle-right" aria-hidden="true"></i>
       </div>
     </nav>
 
-    <main class="dashboard-main">
+    <main id="dashboard" class="dashboard-main">
       <div class="dashboard-container">
         <div class="main-column">
           <div class="left-panel">
@@ -205,11 +515,17 @@
                 </div>
               </div>
 
-              <button class="continue-btn">Continue</button>
+              <button
+                type="button"
+                class="continue-btn"
+                id="continue-course-btn"
+              >
+                Continue
+              </button>
             </div>
 
-            <a href="#" class="dashboard-link">
-              <i class="fa-solid fa-table-columns"></i>
+            <a href="#learn" class="dashboard-link" id="go-dashboard-link">
+              <i class="fa-solid fa-table-columns" aria-hidden="true"></i>
               Go to your dashboard
             </a>
           </div>
@@ -218,7 +534,7 @@
         <div class="right-panel">
           <div class="stats-card">
             <div class="stat-item">
-              <i class="fa-solid fa-bolt xp-icon"></i>
+              <i class="fa-solid fa-bolt xp-icon" aria-hidden="true"></i>
               <span class="stat-value text-green">50</span>
               <span class="stat-label">Total XP</span>
             </div>
@@ -226,7 +542,7 @@
             <div class="stat-divider"></div>
 
             <div class="stat-item">
-              <i class="fa-solid fa-fire streak-icon"></i>
+              <i class="fa-solid fa-fire streak-icon" aria-hidden="true"></i>
               <span class="stat-value">1</span>
               <span class="stat-label">Day streak</span>
             </div>
@@ -234,30 +550,39 @@
             <div class="stat-divider"></div>
 
             <div class="stat-item">
-              <i class="fa-solid fa-medal league-icon"></i>
+              <i class="fa-solid fa-medal league-icon" aria-hidden="true"></i>
               <span class="stat-value">Join</span>
               <span class="stat-label">Weekly league</span>
             </div>
           </div>
 
           <div class="action-cards">
-            <div class="action-card">
-              <i class="fa-solid fa-desktop text-green icon-large"></i>
+            <a href="#spaces" class="action-card">
+              <i
+                class="fa-solid fa-desktop text-green icon-large"
+                aria-hidden="true"
+              ></i>
               <h4>Spaces</h4>
               <p>Build &amp; Host</p>
-            </div>
+            </a>
 
-            <div class="action-card">
-              <i class="fa-solid fa-puzzle-piece text-green icon-large"></i>
+            <a href="#practice" class="action-card">
+              <i
+                class="fa-solid fa-puzzle-piece text-green icon-large"
+                aria-hidden="true"
+              ></i>
               <h4>Practice</h4>
               <p>Weekly problem</p>
-            </div>
+            </a>
 
-            <div class="action-card">
-              <i class="fa-solid fa-award text-green icon-large"></i>
+            <a href="#certificates" class="action-card">
+              <i
+                class="fa-solid fa-award text-green icon-large"
+                aria-hidden="true"
+              ></i>
               <h4>Certificates</h4>
               <p>Get certified</p>
-            </div>
+            </a>
           </div>
         </div>
       </div>
@@ -274,14 +599,22 @@
           </p>
 
           <div class="hero-buttons">
-            <a href="#" class="store-btn">
+            <a
+              href="#adventure-banner"
+              class="store-btn"
+              data-toast="W3Schools Adventure App is available on the App Store (UI Demo)"
+            >
               <i class="fa-brands fa-apple" aria-hidden="true"></i>
               <div class="store-btn-text">
                 <span class="small-text">Download on the</span>
                 <span class="large-text">App Store</span>
               </div>
             </a>
-            <a href="#" class="store-btn">
+            <a
+              href="#adventure-banner"
+              class="store-btn"
+              data-toast="W3Schools Adventure App is available on Google Play (UI Demo)"
+            >
               <img
                 src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg"
                 alt="Google Play"
@@ -292,7 +625,7 @@
                 <span class="large-text">Google Play</span>
               </div>
             </a>
-            <a href="#" class="store-btn">
+            <a href="#learn" class="store-btn" data-open-playground="python">
               <svg
                 class="store-btn-icon"
                 viewBox="0 0 32 32"
@@ -328,8 +661,8 @@
             </a>
           </div>
 
-          <a href="#" class="learn-more-link"
-            >Learn more about the app <i class="fa fa-angle-right"></i
+          <a href="#adventure-banner" class="learn-more-link"
+            >Learn more about the app <i class="fa fa-angle-right" aria-hidden="true"></i
           ></a>
         </div>
 
@@ -365,17 +698,33 @@
               </div>
 
               <div class="game-ui-footer">
-                <button class="footer-btn">
-                  <i class="fa-solid fa-house"></i>
+                <button
+                  type="button"
+                  class="footer-btn"
+                  aria-label="Adventure Home"
+                >
+                  <i class="fa-solid fa-house" aria-hidden="true"></i>
                 </button>
-                <button class="footer-btn">
-                  <i class="fa-solid fa-book"></i>
+                <button
+                  type="button"
+                  class="footer-btn"
+                  aria-label="Adventure Lessons"
+                >
+                  <i class="fa-solid fa-book" aria-hidden="true"></i>
                 </button>
-                <button class="footer-btn">
-                  <i class="fa-solid fa-lightbulb"></i>
+                <button
+                  type="button"
+                  class="footer-btn"
+                  aria-label="Adventure Hints"
+                >
+                  <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
                 </button>
-                <button class="footer-btn">
-                  <i class="fa-solid fa-user"></i>
+                <button
+                  type="button"
+                  class="footer-btn"
+                  aria-label="Adventure Profile"
+                >
+                  <i class="fa-solid fa-user" aria-hidden="true"></i>
                 </button>
               </div>
             </div>
@@ -392,7 +741,7 @@
     </section>
 
     <!-- ===== WHAT DO YOU WANT TO LEARN SECTION ===== -->
-    <section class="learn-section fade-in">
+    <section id="learn" class="learn-section fade-in">
       <div class="learn-container">
         <div class="learn-header slide-up">
           <span class="learn-eyebrow">TUTORIALS</span>
@@ -471,6 +820,15 @@
               <span class="dot dot-green"></span>
             </div>
             <div class="editor-title" id="learn-editor-title">HTML example</div>
+            <button
+              type="button"
+              class="editor-copy-btn"
+              id="learn-copy-btn"
+              aria-label="Copy code to clipboard"
+            >
+              <i class="fa-regular fa-copy" aria-hidden="true"></i>
+              <span>Copy</span>
+            </button>
           </div>
           <div class="editor-body">
             <pre class="code-content" id="learn-code-content"><span class="code-gray">&lt;!DOCTYPE html&gt;</span>
@@ -487,42 +845,53 @@
 <span class="code-pink">&lt;/html&gt;</span></pre>
           </div>
           <div class="editor-footer">
-            <a href="#" class="try-it-btn">Try it Yourself &raquo;</a>
+            <a
+              href="#tryit-modal"
+              class="try-it-btn"
+              id="learn-try-it-btn"
+              role="button"
+              aria-haspopup="dialog"
+              aria-controls="tryit-modal"
+              >Try it Yourself &raquo;</a
+            >
           </div>
         </div>
 
         <div class="learn-actions slide-up-delayed">
-          <a href="#" class="action-btn" id="learn-btn-primary">Learn HTML</a>
-          <a href="#" class="action-btn" id="learn-btn-reference"
+          <a href="#tryit-modal" class="action-btn" id="learn-btn-primary"
+            >Learn HTML</a
+          >
+          <a href="#languages" class="action-btn" id="learn-btn-reference"
             >HTML Reference</a
           >
-          <a href="#" class="action-btn" id="learn-btn-cert"
+          <a href="#certificates" class="action-btn" id="learn-btn-cert"
             >HTML Certificate</a
           >
         </div>
       </div>
     </section>
     <!-- ===== ALL LANGUAGES SECTION ===== -->
-    <section class="all-languages-section fade-in">
+    <section id="languages" class="all-languages-section fade-in">
       <div class="all-languages-container slide-up">
         <h3 class="languages-title">All languages</h3>
         <div class="languages-grid">
-          <a href="#" class="lang-card">
-            <i class="fa-brands fa-html5 lang-icon" style="color: #e34f26"></i>
+          <a href="#learn" class="lang-card" id="lang-html" data-lang-card="html">
+            <i class="fa-brands fa-html5 lang-icon" style="color: #e34f26" aria-hidden="true"></i>
             <h4>HTML</h4>
             <p>The building blocks of every webpage</p>
           </a>
 
-          <a href="#" class="lang-card">
+          <a href="#learn" class="lang-card" id="lang-css" data-lang-card="css">
             <i
               class="fa-brands fa-css3-alt lang-icon"
               style="color: #1572b6"
+              aria-hidden="true"
             ></i>
             <h4>CSS</h4>
             <p>Style and layout for web pages</p>
           </a>
 
-          <a href="#" class="lang-card">
+          <a href="#learn" class="lang-card" id="lang-js" data-lang-card="js">
             <svg
               class="lang-svg-icon"
               viewBox="0 0 48 48"
@@ -545,16 +914,17 @@
             <p>Interactive and dynamic web pages</p>
           </a>
 
-          <a href="#" class="lang-card">
+          <a href="#learn" class="lang-card" id="lang-sql" data-lang-card="sql">
             <i
               class="fa-solid fa-database lang-icon"
               style="color: #3b82f6"
+              aria-hidden="true"
             ></i>
             <h4>SQL</h4>
             <p>Query and manage databases</p>
           </a>
 
-          <a href="#" class="lang-card">
+          <a href="#learn" class="lang-card" id="lang-python" data-lang-card="python">
             <svg
               class="lang-svg-icon"
               viewBox="0 0 48 48"
@@ -573,13 +943,13 @@
             <p>Popular language for web, data &amp; AI</p>
           </a>
 
-          <a href="#" class="lang-card">
-            <i class="fa-brands fa-java lang-icon" style="color: #f89820"></i>
+          <a href="#lang-java" class="lang-card" id="lang-java" data-lang-card="java">
+            <i class="fa-brands fa-java lang-icon" style="color: #f89820" aria-hidden="true"></i>
             <h4>Java</h4>
             <p>Object-oriented programming language</p>
           </a>
 
-          <a href="#" class="lang-card">
+          <a href="#lang-c" class="lang-card" id="lang-c" data-lang-card="c">
             <svg
               class="lang-svg-icon"
               viewBox="0 0 48 48"
@@ -605,7 +975,7 @@
             <p>A powerful general-purpose language</p>
           </a>
 
-          <a href="#" class="lang-card">
+          <a href="#lang-cpp" class="lang-card" id="lang-cpp" data-lang-card="cpp">
             <svg
               class="lang-svg-icon"
               viewBox="0 0 48 48"
@@ -631,7 +1001,7 @@
             <p>The language behind games &amp; engines</p>
           </a>
 
-          <a href="#" class="lang-card">
+          <a href="#lang-csharp" class="lang-card" id="lang-csharp" data-lang-card="csharp">
             <svg
               class="lang-svg-icon"
               viewBox="0 0 48 48"
@@ -657,43 +1027,50 @@
             <p>Build apps, games and web services</p>
           </a>
 
-          <a href="#" class="lang-card">
-            <i class="fa-brands fa-php lang-icon" style="color: #777bb4"></i>
+          <a href="#lang-php" class="lang-card" id="lang-php" data-lang-card="php">
+            <i class="fa-brands fa-php lang-icon" style="color: #777bb4" aria-hidden="true"></i>
             <h4>PHP</h4>
             <p>Server-side scripting language</p>
           </a>
 
-          <a href="#" class="lang-card">
-            <i class="fa-brands fa-react lang-icon" style="color: #61dafb"></i>
+          <a href="#lang-react" class="lang-card" id="lang-react" data-lang-card="react">
+            <i class="fa-brands fa-react lang-icon" style="color: #61dafb" aria-hidden="true"></i>
             <h4>React</h4>
             <p>Build interactive user interfaces</p>
           </a>
 
-          <a href="#" class="lang-card">
-            <i class="fa-solid fa-server lang-icon" style="color: #00758f"></i>
+          <a href="#lang-mysql" class="lang-card" id="lang-mysql" data-lang-card="mysql">
+            <i class="fa-solid fa-server lang-icon" style="color: #00758f" aria-hidden="true"></i>
             <h4>MySQL</h4>
             <p>Store and manage relational data</p>
           </a>
 
-          <a href="#" class="lang-card">
+          <a href="#lang-excel" class="lang-card" id="lang-excel" data-lang-card="excel">
             <i
               class="fa-solid fa-file-excel lang-icon"
               style="color: #217346"
+              aria-hidden="true"
             ></i>
             <h4>Excel</h4>
             <p>Spreadsheets and data</p>
           </a>
 
-          <a href="#" class="lang-card">
+          <a href="#lang-dsa" class="lang-card" id="lang-dsa" data-lang-card="dsa">
             <i
               class="fa-solid fa-network-wired lang-icon"
               style="color: #0078d4"
+              aria-hidden="true"
             ></i>
             <h4>DSA</h4>
             <p>Data Structures and Algorithms</p>
           </a>
 
-          <a href="#" class="lang-card wide-card">
+          <a
+            href="#learn"
+            class="lang-card wide-card"
+            id="lang-browse-all"
+            data-open-menu="tutorials"
+          >
             <div class="wide-card-left">
               <div class="w3-logo-badge">W3</div>
             </div>
@@ -711,7 +1088,7 @@
     </section>
 
     <!-- ===== CERTIFICATES SECTION ===== -->
-    <section class="certificates-section fade-in">
+    <section id="certificates" class="certificates-section fade-in">
       <div class="cert-container slide-up">
         <div class="cert-left">
           <span class="cert-eyebrow">CERTIFICATES</span>
@@ -721,8 +1098,18 @@
             credential trusted by employers since 1999.
           </p>
           <div class="cert-buttons">
-            <a href="#" class="cert-btn btn-primary">Get certified</a>
-            <a href="#" class="cert-btn btn-secondary">See all certificates</a>
+            <a
+              href="#certificates"
+              class="cert-btn btn-primary"
+              data-toast="Certification exam preview ready — choose a track from Certificates!"
+              >Get certified</a
+            >
+            <a
+              href="#certificates"
+              class="cert-btn btn-secondary"
+              data-open-menu="certificates"
+              >See all certificates</a
+            >
           </div>
         </div>
 
@@ -787,7 +1174,7 @@
                 </text>
               </svg>
             </div>
-            <h4>Certified HTML Developer</h4>
+            <h4 id="cert-card-title">Certified HTML Developer</h4>
             <p class="issued-by">Issued by W3Schools</p>
             <div class="cert-divider"></div>
             <div class="cert-footer">
@@ -800,12 +1187,12 @@
     </section>
 
     <!-- ===== SPACES SECTION ===== -->
-    <section class="spaces-section fade-in">
+    <section id="spaces" class="spaces-section fade-in">
       <div class="spaces-container slide-up">
         <div class="spaces-left">
           <div class="browser-mockup">
             <div class="browser-header">
-              <div class="window-controls">
+              <div class="window-controls" aria-hidden="true">
                 <span class="dot dot-red"></span>
                 <span class="dot dot-yellow"></span>
                 <span class="dot dot-green"></span>
@@ -815,12 +1202,19 @@
 
             <div class="browser-body">
               <div class="spaces-editor">
-                <div class="file-tabs" role="tablist">
+                <div
+                  class="file-tabs"
+                  role="tablist"
+                  aria-label="Spaces project files"
+                >
                   <button
                     type="button"
                     class="tab active"
+                    id="spaces-tab-html"
                     role="tab"
                     aria-selected="true"
+                    aria-controls="spaces-code-content"
+                    tabindex="0"
                     data-file="html"
                   >
                     index.html
@@ -828,14 +1222,22 @@
                   <button
                     type="button"
                     class="tab"
+                    id="spaces-tab-css"
                     role="tab"
                     aria-selected="false"
+                    aria-controls="spaces-code-content"
+                    tabindex="-1"
                     data-file="css"
                   >
                     style.css
                   </button>
                 </div>
-                <pre class="code-content spaces-code" id="spaces-code-content"><span class="code-pink">&lt;h1&gt;</span><span class="code-white">My Portfolio</span><span class="code-pink">&lt;/h1&gt;</span>
+                <pre
+                  class="code-content spaces-code"
+                  id="spaces-code-content"
+                  role="tabpanel"
+                  aria-labelledby="spaces-tab-html"
+                ><span class="code-pink">&lt;h1&gt;</span><span class="code-white">My Portfolio</span><span class="code-pink">&lt;/h1&gt;</span>
 
 <span class="code-pink">&lt;p&gt;</span><span class="code-white">Built with Spaces.</span><span class="code-pink">&lt;/p&gt;</span>
 
@@ -848,8 +1250,16 @@
                 </div>
                 <div class="preview-content">
                   <h3 class="preview-heading">My Portfolio</h3>
-                  <p class="preview-subtitle">Built with Spaces.</p>
-                  <a href="#" class="preview-cta">Say hi</a>
+                  <p class="preview-subtitle" id="spaces-preview-subtitle">
+                    Built with Spaces.
+                  </p>
+                  <a
+                    href="#spaces"
+                    class="preview-cta"
+                    id="spaces-preview-cta"
+                    role="button"
+                    >Say hi</a
+                  >
                 </div>
               </div>
             </div>
@@ -865,28 +1275,33 @@
           </p>
           <div class="spaces-features">
             <span class="feature-item"
-              ><i class="fa-solid fa-check" style="color: #04aa6d"></i> No
+              ><i class="fa-solid fa-check" style="color: #04aa6d" aria-hidden="true"></i> No
               setup</span
             >
             <span class="feature-item"
-              ><i class="fa-solid fa-check" style="color: #04aa6d"></i>
+              ><i class="fa-solid fa-check" style="color: #04aa6d" aria-hidden="true"></i>
               Templates to start from</span
             >
             <span class="feature-item"
-              ><i class="fa-solid fa-check" style="color: #04aa6d"></i> Hosting
+              ><i class="fa-solid fa-check" style="color: #04aa6d" aria-hidden="true"></i> Hosting
               included</span
             >
           </div>
           <div class="cert-buttons">
-            <a href="#" class="cert-btn btn-primary">Try Spaces</a>
-            <a href="#" class="cert-btn btn-secondary">Learn more</a>
+            <a
+              href="#tryit-modal"
+              class="cert-btn btn-primary"
+              data-open-playground="spaces"
+              >Try Spaces</a
+            >
+            <a href="#learn" class="cert-btn btn-secondary">Learn more</a>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ===== PRACTICE SECTION ===== -->
-    <section class="practice-section fade-in">
+    <section id="practice" class="practice-section fade-in">
       <div class="practice-container slide-up">
         <span class="cert-eyebrow">TEST YOUR SKILLS</span>
         <h2 class="cert-title">Practice with W3Schools</h2>
@@ -895,15 +1310,30 @@
         </p>
 
         <div class="cert-buttons practice-buttons">
-          <a href="#" class="cert-btn btn-primary">Exercises</a>
-          <a href="#" class="cert-btn btn-secondary">Quizzes</a>
-          <a href="#" class="cert-btn btn-secondary">Weekly problem</a>
+          <a
+            href="#practice"
+            class="cert-btn btn-primary"
+            data-open-menu="exercises"
+            >Exercises</a
+          >
+          <a
+            href="#tryit-modal"
+            class="cert-btn btn-secondary"
+            data-open-playground="js"
+            >Quizzes</a
+          >
+          <a
+            href="#tryit-modal"
+            class="cert-btn btn-secondary"
+            data-open-playground="challenge"
+            >Weekly problem</a
+          >
         </div>
       </div>
     </section>
 
     <!-- ===== ADVENTURE BANNER SECTION ===== -->
-    <section class="adv-banner-section fade-in">
+    <section id="adventure-banner" class="adv-banner-section fade-in">
       <div class="adv-path" aria-hidden="true"></div>
 
       <div class="adv-scenery" aria-hidden="true">
@@ -932,14 +1362,22 @@
           </p>
 
           <div class="adv-store-buttons">
-            <a href="#" class="store-btn">
+            <a
+              href="#adventure-app"
+              class="store-btn"
+              data-toast="W3Schools Adventure Mode is available on the App Store (UI Demo)"
+            >
               <i class="fa-brands fa-apple" aria-hidden="true"></i>
               <div class="store-btn-text">
                 <span class="small-text">Download on the</span>
                 <span class="large-text">App Store</span>
               </div>
             </a>
-            <a href="#" class="store-btn">
+            <a
+              href="#adventure-app"
+              class="store-btn"
+              data-toast="W3Schools Adventure Mode is available on Google Play (UI Demo)"
+            >
               <img
                 src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg"
                 alt="Google Play"
@@ -950,7 +1388,11 @@
                 <span class="large-text">Google Play</span>
               </div>
             </a>
-            <a href="#" class="store-btn">
+            <a
+              href="#tryit-modal"
+              class="store-btn"
+              data-open-playground="python"
+            >
               <svg
                 class="store-btn-icon"
                 viewBox="0 0 32 32"
@@ -1009,7 +1451,7 @@
     </section>
 
     <!-- ===== FOOTER SECTION ===== -->
-    <footer class="site-footer">
+    <footer id="footer" class="site-footer">
       <div class="footer-container">
         <!-- Top Row -->
         <div class="footer-top">
@@ -1020,12 +1462,16 @@
             <div class="footer-logo-sub">schools</div>
           </div>
           <div class="footer-top-links">
-            <a href="#">PLUS</a>
-            <a href="#">SPACES</a>
-            <a href="#">GET CERTIFIED</a>
-            <a href="#">FOR TEACHERS</a>
-            <a href="#">PRACTICE</a>
-            <a href="#">CONTACT US</a>
+            <a href="#certificates">PLUS</a>
+            <a href="#spaces">SPACES</a>
+            <a href="#certificates">GET CERTIFIED</a>
+            <a href="#learn">FOR TEACHERS</a>
+            <a href="#practice">PRACTICE</a>
+            <a
+              href="#footer"
+              data-toast="PixelCraft Educational UI Clone by Jeril Mark"
+              >CONTACT US</a
+            >
           </div>
         </div>
 
@@ -1033,78 +1479,113 @@
         <div class="footer-grid">
           <div class="footer-col">
             <h4>Top Tutorials</h4>
-            <a href="#">HTML Tutorial</a>
-            <a href="#">CSS Tutorial</a>
-            <a href="#">JavaScript Tutorial</a>
-            <a href="#">How To Tutorial</a>
-            <a href="#">SQL Tutorial</a>
-            <a href="#">Python Tutorial</a>
-            <a href="#">W3.CSS Tutorial</a>
-            <a href="#">Bootstrap Tutorial</a>
-            <a href="#">PHP Tutorial</a>
-            <a href="#">Java Tutorial</a>
-            <a href="#">C++ Tutorial</a>
-            <a href="#">jQuery Tutorial</a>
+            <a href="#learn" data-select-lang="html">HTML Tutorial</a>
+            <a href="#learn" data-select-lang="css">CSS Tutorial</a>
+            <a href="#learn" data-select-lang="js">JavaScript Tutorial</a>
+            <a href="#learn" data-select-lang="html">How To Tutorial</a>
+            <a href="#learn" data-select-lang="sql">SQL Tutorial</a>
+            <a href="#learn" data-select-lang="python">Python Tutorial</a>
+            <a href="#learn" data-select-lang="css">W3.CSS Tutorial</a>
+            <a href="#languages">Bootstrap Tutorial</a>
+            <a href="#lang-php">PHP Tutorial</a>
+            <a href="#lang-java">Java Tutorial</a>
+            <a href="#lang-cpp">C++ Tutorial</a>
+            <a href="#languages">jQuery Tutorial</a>
           </div>
           <div class="footer-col">
             <h4>Top References</h4>
-            <a href="#">HTML Reference</a>
-            <a href="#">CSS Reference</a>
-            <a href="#">JavaScript Reference</a>
-            <a href="#">SQL Reference</a>
-            <a href="#">Python Reference</a>
-            <a href="#">W3.CSS Reference</a>
-            <a href="#">Bootstrap Reference</a>
-            <a href="#">PHP Reference</a>
-            <a href="#">HTML Colors</a>
-            <a href="#">Java Reference</a>
-            <a href="#">AngularJS Reference</a>
-            <a href="#">jQuery Reference</a>
+            <a href="#learn" data-select-lang="html">HTML Reference</a>
+            <a href="#learn" data-select-lang="css">CSS Reference</a>
+            <a href="#learn" data-select-lang="js">JavaScript Reference</a>
+            <a href="#learn" data-select-lang="sql">SQL Reference</a>
+            <a href="#learn" data-select-lang="python">Python Reference</a>
+            <a href="#languages">W3.CSS Reference</a>
+            <a href="#languages">Bootstrap Reference</a>
+            <a href="#lang-php">PHP Reference</a>
+            <a href="#learn" data-select-lang="css">HTML Colors</a>
+            <a href="#lang-java">Java Reference</a>
+            <a href="#languages">AngularJS Reference</a>
+            <a href="#languages">jQuery Reference</a>
           </div>
           <div class="footer-col">
             <h4>Top Examples</h4>
-            <a href="#">HTML Examples</a>
-            <a href="#">CSS Examples</a>
-            <a href="#">JavaScript Examples</a>
-            <a href="#">How To Examples</a>
-            <a href="#">SQL Examples</a>
-            <a href="#">Python Examples</a>
-            <a href="#">W3.CSS Examples</a>
-            <a href="#">Bootstrap Examples</a>
-            <a href="#">PHP Examples</a>
-            <a href="#">Java Examples</a>
-            <a href="#">XML Examples</a>
-            <a href="#">jQuery Examples</a>
+            <a href="#tryit-modal" data-open-playground="html">HTML Examples</a>
+            <a href="#tryit-modal" data-open-playground="css">CSS Examples</a>
+            <a href="#tryit-modal" data-open-playground="js">JavaScript Examples</a>
+            <a href="#tryit-modal" data-open-playground="spaces">How To Examples</a>
+            <a href="#tryit-modal" data-open-playground="sql">SQL Examples</a>
+            <a href="#tryit-modal" data-open-playground="python">Python Examples</a>
+            <a href="#learn" data-select-lang="css">W3.CSS Examples</a>
+            <a href="#languages">Bootstrap Examples</a>
+            <a href="#lang-php">PHP Examples</a>
+            <a href="#lang-java">Java Examples</a>
+            <a href="#languages">XML Examples</a>
+            <a href="#languages">jQuery Examples</a>
           </div>
           <div class="footer-col">
             <h4>Get Certified</h4>
-            <a href="#">HTML Certificate</a>
-            <a href="#">CSS Certificate</a>
-            <a href="#">JavaScript Certificate</a>
-            <a href="#">Front End Certificate</a>
-            <a href="#">SQL Certificate</a>
-            <a href="#">Python Certificate</a>
-            <a href="#">PHP Certificate</a>
-            <a href="#">jQuery Certificate</a>
-            <a href="#">Java Certificate</a>
-            <a href="#">C++ Certificate</a>
-            <a href="#">C# Certificate</a>
-            <a href="#">XML Certificate</a>
+            <a href="#certificates" data-cert-track="HTML">HTML Certificate</a>
+            <a href="#certificates" data-cert-track="CSS">CSS Certificate</a>
+            <a href="#certificates" data-cert-track="JavaScript">JavaScript Certificate</a>
+            <a href="#certificates" data-cert-track="Front End">Front End Certificate</a>
+            <a href="#certificates" data-cert-track="SQL">SQL Certificate</a>
+            <a href="#certificates" data-cert-track="Python">Python Certificate</a>
+            <a href="#certificates" data-cert-track="PHP">PHP Certificate</a>
+            <a href="#certificates" data-cert-track="jQuery">jQuery Certificate</a>
+            <a href="#certificates" data-cert-track="Java">Java Certificate</a>
+            <a href="#certificates" data-cert-track="C++">C++ Certificate</a>
+            <a href="#certificates" data-cert-track="C#">C# Certificate</a>
+            <a href="#certificates" data-cert-track="XML">XML Certificate</a>
           </div>
         </div>
 
         <!-- Bottom Row -->
         <div class="footer-bottom">
           <div class="footer-social-links">
-            <a href="#"><i class="fa-brands fa-youtube"></i></a>
-            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="#"><i class="fa-brands fa-discord"></i></a>
-            <a href="#"><i class="fa-brands fa-facebook"></i></a>
-            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a
+              href="#footer"
+              aria-label="YouTube"
+              data-toast="YouTube link (PixelCraft UI Demo)"
+              ><i class="fa-brands fa-youtube" aria-hidden="true"></i
+            ></a>
+            <a
+              href="#footer"
+              aria-label="LinkedIn"
+              data-toast="LinkedIn link (PixelCraft UI Demo)"
+              ><i class="fa-brands fa-linkedin" aria-hidden="true"></i
+            ></a>
+            <a
+              href="#footer"
+              aria-label="Discord"
+              data-toast="Discord link (PixelCraft UI Demo)"
+              ><i class="fa-brands fa-discord" aria-hidden="true"></i
+            ></a>
+            <a
+              href="#footer"
+              aria-label="Facebook"
+              data-toast="Facebook link (PixelCraft UI Demo)"
+              ><i class="fa-brands fa-facebook" aria-hidden="true"></i
+            ></a>
+            <a
+              href="#footer"
+              aria-label="Instagram"
+              data-toast="Instagram link (PixelCraft UI Demo)"
+              ><i class="fa-brands fa-instagram" aria-hidden="true"></i
+            ></a>
             <span class="footer-sep" style="width: 20px"></span>
-            <a href="#" class="footer-text-link">FORUM</a>
-            <a href="#" class="footer-text-link">ABOUT</a>
-            <a href="#" class="footer-text-link">ACADEMY</a>
+            <a
+              href="#practice"
+              class="footer-text-link"
+              data-toast="Community Forum (PixelCraft UI Demo)"
+              >FORUM</a
+            >
+            <a
+              href="#dashboard"
+              class="footer-text-link"
+              data-toast="PixelCraft — 1st Place Winning W3Schools UI Clone"
+              >ABOUT</a
+            >
+            <a href="#certificates" class="footer-text-link">ACADEMY</a>
           </div>
           <div class="footer-disclaimer">
             <p>
@@ -1113,8 +1594,23 @@
               Tutorials, references, and examples are constantly reviewed to
               avoid errors, but we cannot warrant full correctness<br />
               of all content. While using W3Schools, you agree to have read and
-              accepted our <a href="#">terms of use</a>,
-              <a href="#">cookies</a> and <a href="#">privacy policy</a>.
+              accepted our
+              <a
+                href="#footer"
+                data-toast="Educational demo — not affiliated with Refsnes Data / W3Schools"
+                >terms of use</a
+              >,
+              <a
+                href="#footer"
+                data-toast="Only your local theme preference is stored in localStorage"
+                >cookies</a
+              >
+              and
+              <a
+                href="#footer"
+                data-toast="No personal data or tracking cookies are collected"
+                >privacy policy</a
+              >.
             </p>
             <p class="copyright">
               Copyright 1999-2026 by Refsnes Data. All Rights Reserved.
@@ -1124,9 +1620,107 @@
         </div>
       </div>
     </footer>
+
+    <!-- ===== TRY IT YOURSELF LIVE PREVIEW MODAL ===== -->
+    <div class="tryit-modal-backdrop" id="tryit-modal-backdrop" hidden>
+      <div
+        class="tryit-modal"
+        id="tryit-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="tryit-modal-title"
+      >
+        <div class="tryit-modal-header">
+          <div class="tryit-modal-heading">
+            <div class="window-controls" aria-hidden="true">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <h2 class="tryit-modal-title" id="tryit-modal-title">
+              Try it Yourself — HTML
+            </h2>
+          </div>
+          <div class="tryit-modal-actions">
+            <button
+              type="button"
+              class="tryit-btn tryit-run-btn"
+              id="tryit-run-btn"
+            >
+              <i class="fa-solid fa-play" aria-hidden="true"></i> Run &raquo;
+            </button>
+            <button
+              type="button"
+              class="tryit-btn tryit-secondary-btn"
+              id="tryit-reset-btn"
+              title="Reset code to default example"
+            >
+              <i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Reset
+            </button>
+            <button
+              type="button"
+              class="tryit-btn tryit-secondary-btn"
+              id="tryit-copy-btn"
+              title="Copy editor code"
+            >
+              <i class="fa-regular fa-copy" aria-hidden="true"></i>
+              <span>Copy</span>
+            </button>
+            <button
+              type="button"
+              class="tryit-close-btn"
+              id="tryit-close-btn"
+              aria-label="Close live preview modal"
+            >
+              <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+        <div class="tryit-modal-body">
+          <div class="tryit-pane tryit-editor-pane">
+            <div class="tryit-pane-bar">
+              <span class="tryit-pane-label" id="tryit-editor-label"
+                >SOURCE CODE</span
+              >
+              <span class="tryit-pane-hint">Ctrl + Enter to run</span>
+            </div>
+            <textarea
+              id="tryit-code-input"
+              class="tryit-code-textarea"
+              spellcheck="false"
+              aria-label="Editable code input"
+            ></textarea>
+          </div>
+          <div class="tryit-pane tryit-preview-pane">
+            <div class="tryit-pane-bar">
+              <span class="tryit-pane-label">LIVE RESULT</span>
+              <span class="tryit-sandbox-badge">Sandboxed</span>
+            </div>
+            <iframe
+              id="tryit-preview-frame"
+              class="tryit-preview-frame"
+              title="Live code preview"
+              sandbox="allow-scripts"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Accessible Toast / Live Announcement -->
+    <div
+      class="app-toast"
+      id="app-toast"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+      hidden
+    ></div>
+
     <script src="src/scripts/theme.js" defer></script>
-    <script src="src/scripts/navigation.js" defer></script>
     <script src="src/scripts/learn.js" defer></script>
+    <script src="src/scripts/menus.js" defer></script>
+    <script src="src/scripts/navigation.js" defer></script>
     <script src="src/scripts/spaces.js" defer></script>
     <script src="src/scripts/adventure.js" defer></script>
   </body>

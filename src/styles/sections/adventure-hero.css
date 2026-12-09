@@ -23,6 +23,7 @@
   );
   border: 1px solid var(--hero-border);
   border-radius: var(--radius);
+  box-shadow: var(--card-shadow);
   padding: 56px 72px;
   margin: 0 auto;
 }
@@ -74,7 +75,7 @@
   gap: 10px;
   background-color: #000000;
   color: #ffffff;
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 9px;
   padding: 8px 14px;
   text-decoration: none;
@@ -82,13 +83,19 @@
   transition:
     transform 0.2s ease,
     background-color 0.2s ease,
-    border-color 0.2s ease;
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .store-btn:hover {
   transform: translateY(-2px);
   background-color: #1a1a1a;
-  border-color: rgba(255, 255, 255, 0.32);
+  border-color: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.26);
+}
+
+.store-btn:active {
+  transform: translateY(0);
 }
 
 .store-btn i {
@@ -337,6 +344,10 @@
 }
 
 @media (max-width: 480px) {
+  .adventure-main {
+    padding: 36px 14px 52px;
+  }
+
   .adventure-hero {
     padding: 32px 16px 40px;
     border-radius: 18px;
@@ -362,5 +373,41 @@
     width: 76px;
     right: -14px;
     bottom: -10px;
+  }
+}
+
+@media (max-width: 380px) {
+  .adventure-main {
+    padding: 32px 12px 48px;
+  }
+
+  .adventure-hero {
+    padding: 28px 14px 36px;
+  }
+
+  .hero-title {
+    font-size: 29px;
+  }
+
+  .phone-mockup {
+    width: 214px;
+    height: 424px;
+    border-width: 8px;
+    border-radius: 30px;
+  }
+
+  .phone-screen {
+    border-radius: 22px;
+  }
+
+  .footer-btn {
+    padding: 4px 9px;
+    font-size: 12px;
+  }
+
+  .hero-mascot {
+    width: 68px;
+    right: -10px;
+    bottom: -8px;
   }
 }

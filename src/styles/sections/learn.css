@@ -25,7 +25,7 @@
   display: block;
   font-size: 12px;
   font-weight: 800;
-  color: var(--w3-green-bright);
+  color: var(--w3-green-text);
   letter-spacing: 2px;
   margin-bottom: 12px;
   text-transform: uppercase;
@@ -119,6 +119,7 @@
 
 .pill:hover {
   background-color: var(--bg-card-hover);
+  border-color: rgba(4, 170, 109, 0.4);
   transform: translateY(-1px);
 }
 
@@ -228,19 +229,30 @@ body.light-mode .pill.active {
 }
 
 .try-it-btn {
-  display: inline-block;
-  background-color: var(--w3-green);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--w3-green-btn);
   color: #ffffff;
   font-size: 15px;
   font-weight: 700;
   text-decoration: none;
   padding: 10px 22px;
   border-radius: 6px;
-  transition: background-color 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    transform 0.15s ease,
+    box-shadow 0.2s ease;
 }
 
 .try-it-btn:hover {
-  background-color: var(--w3-green-hover);
+  background-color: var(--w3-green-btn-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(3, 133, 84, 0.28);
+}
+
+.try-it-btn:active {
+  transform: translateY(0);
 }
 
 /* 3 Equal-Width Action Buttons matching reference */
@@ -268,12 +280,14 @@ body.light-mode .pill.active {
   transition:
     background-color 0.18s ease,
     border-color 0.18s ease,
-    transform 0.15s ease;
+    transform 0.15s ease,
+    box-shadow 0.18s ease;
 }
 
 .action-btn:hover {
   background-color: var(--bg-card-hover);
   border-color: var(--w3-green);
+  box-shadow: var(--card-shadow-hover);
   transform: translateY(-1px);
 }
 
@@ -301,9 +315,48 @@ body.light-mode .pill.active {
   }
 }
 
+@media (max-width: 640px) {
+  .learn-desc br {
+    display: none;
+  }
+}
+
 @media (max-width: 560px) {
   .learn-actions {
     grid-template-columns: 1fr;
     gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .learn-section {
+    padding: 56px 14px 44px;
+  }
+
+  .language-pills {
+    gap: 8px;
+  }
+
+  .pill {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+
+  .editor-header {
+    padding: 11px 12px;
+    gap: 8px;
+  }
+
+  .editor-body {
+    margin: 0 12px;
+  }
+
+  .code-content {
+    font-size: 12.5px;
+    padding: 14px 12px;
+  }
+
+  .editor-footer {
+    padding: 12px 12px 14px;
   }
 }

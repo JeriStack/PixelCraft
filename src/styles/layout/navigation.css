@@ -49,8 +49,12 @@ body.light-mode .top-nav {
 }
 
 .nav-left a:hover {
-  background-color: var(--w3-green);
+  background-color: var(--w3-green-btn);
   color: #ffffff;
+}
+
+.nav-left a:focus-visible {
+  outline-offset: -3px;
 }
 
 .nav-left .logo {
@@ -86,6 +90,14 @@ body.light-mode .top-nav {
   border: 1px solid #d1d5db;
   border-radius: 25px;
   background-color: #ffffff;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.search-bar:focus-within {
+  border-color: var(--w3-green-btn);
+  box-shadow: 0 0 0 3px rgba(4, 170, 109, 0.28);
 }
 
 .search-bar input {
@@ -97,6 +109,10 @@ body.light-mode .top-nav {
   background: transparent;
   color: #111111;
   font-size: 14px;
+}
+
+.search-bar input:focus-visible {
+  outline: none;
 }
 
 .search-bar input::placeholder {
@@ -231,11 +247,18 @@ body.light-mode .app-promo-pill {
   white-space: nowrap;
   font-size: 14px;
   font-weight: 700;
-  transition: background-color 0.15s ease;
+  transition:
+    background-color 0.15s ease,
+    transform 0.15s ease;
 }
 
 .paid-courses-btn:hover {
   background-color: var(--w3-purple-hover);
+  transform: translateY(-1px);
+}
+
+.paid-courses-btn:active {
+  transform: translateY(0);
 }
 
 .profile-avatar {
@@ -244,8 +267,14 @@ body.light-mode .app-promo-pill {
   align-items: center;
   justify-content: center;
   padding: 0 4px;
+  border-radius: 50%;
   cursor: pointer;
   flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.profile-avatar:hover {
+  transform: scale(1.04);
 }
 
 .profile-avatar img {
@@ -327,6 +356,12 @@ body.light-mode .app-promo-pill {
   background-color: #000000;
 }
 
+.nav-scroll a:focus-visible,
+.scroll-arrow:focus-visible {
+  outline: 2.5px solid var(--w3-green-bright);
+  outline-offset: -3px;
+}
+
 .scroll-arrow {
   display: flex;
   align-items: center;
@@ -352,9 +387,23 @@ body.light-mode .app-promo-pill {
 /* ===== RESPONSIVE NAVIGATION ===== */
 
 @media (max-width: 1200px) {
+  .top-nav {
+    padding: 0 10px;
+    gap: 6px;
+  }
+
   .nav-left a {
     padding: 0 8px;
     font-size: 14px;
+  }
+
+  .nav-center {
+    padding-left: 6px;
+    min-width: 110px;
+  }
+
+  .nav-right {
+    gap: 4px;
   }
 
   .nav-right .nav-link {
@@ -373,6 +422,48 @@ body.light-mode .app-promo-pill {
 
   .search-bar {
     max-width: 165px;
+  }
+}
+
+@media (max-width: 1090px) {
+  .nav-left a {
+    padding: 0 6px;
+    font-size: 13.5px;
+  }
+
+  .nav-left .logo {
+    padding: 0 8px 0 2px;
+  }
+
+  .nav-center {
+    padding-left: 2px;
+    min-width: 0;
+    flex: 1 1 120px;
+  }
+
+  .search-bar {
+    max-width: 132px;
+    padding: 0 9px 0 11px;
+  }
+
+  .more-options-toggle {
+    display: none;
+  }
+
+  .nav-right .nav-link {
+    padding: 7px 6px;
+    font-size: 13px;
+  }
+
+  .app-promo-pill {
+    padding: 4px 8px 4px 6px;
+    gap: 6px;
+    font-size: 12px;
+  }
+
+  .paid-courses-btn {
+    padding: 7px 11px;
+    font-size: 12.5px;
   }
 }
 
@@ -406,7 +497,7 @@ body.light-mode .app-promo-pill {
   .mobile-nav-right {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 8px;
   }
 
   .mobile-nav .logo {
@@ -422,11 +513,20 @@ body.light-mode .app-promo-pill {
   }
 
   .mobile-icon {
-    font-size: 20px;
+    font-size: 19px;
     color: var(--text-top-nav);
     text-decoration: none;
-    display: flex;
+    display: inline-flex;
     align-items: center;
+    justify-content: center;
+    min-width: 34px;
+    min-height: 34px;
+    border-radius: 8px;
+    transition: background-color 0.15s ease;
+  }
+
+  .mobile-icon:hover {
+    background-color: var(--hover-top-nav);
   }
 
   .mobile-promo {
@@ -435,6 +535,7 @@ body.light-mode .app-promo-pill {
     align-items: center;
     background-color: transparent;
     padding: 0;
+    margin-right: 4px;
   }
 
   .mobile-promo::after {
@@ -448,6 +549,7 @@ body.light-mode .app-promo-pill {
     content: "NEW";
     font-size: 8px;
     font-weight: 800;
+    line-height: 1;
   }
 
   .mobile-promo img {
@@ -464,10 +566,15 @@ body.light-mode .app-promo-pill {
     width: 34px;
     height: 34px;
     border-radius: 8px;
-    background-color: var(--w3-green);
+    background-color: var(--w3-green-btn);
     color: #ffffff;
     text-decoration: none;
     font-size: 15px;
+    transition: background-color 0.15s ease;
+  }
+
+  .mobile-user-btn:hover {
+    background-color: var(--w3-green-btn-hover);
   }
 
   .mobile-nav .profile-avatar {
@@ -491,7 +598,7 @@ body.light-mode .app-promo-pill {
 
 @media (max-width: 600px) {
   .mobile-nav {
-    gap: 8px;
+    gap: 6px;
     padding: 0 10px;
   }
 
@@ -501,11 +608,13 @@ body.light-mode .app-promo-pill {
 
   .mobile-nav-left,
   .mobile-nav-right {
-    gap: 10px;
+    gap: 6px;
   }
 
   .mobile-icon {
     font-size: 18px;
+    min-width: 32px;
+    min-height: 32px;
   }
 
   .mobile-promo img {
@@ -527,12 +636,18 @@ body.light-mode .app-promo-pill {
 
 @media (max-width: 360px) {
   .mobile-nav {
-    padding: 0 6px;
+    padding: 0 8px;
   }
 
   .mobile-nav-left,
   .mobile-nav-right {
-    gap: 7px;
+    gap: 4px;
+  }
+
+  .mobile-icon {
+    min-width: 30px;
+    min-height: 30px;
+    font-size: 17px;
   }
 
   .mobile-promo {

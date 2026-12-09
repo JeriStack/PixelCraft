@@ -5,13 +5,13 @@
   width: 100%;
   overflow: hidden;
   border-top: 1px solid var(--border-color);
-  min-height: 300px;
+  min-height: 316px;
   /* Soft atmospheric horizon blend matching dark & light references */
   background: linear-gradient(
     180deg,
     var(--adv-sky-top) 0%,
-    var(--adv-sky-bottom) 34%,
-    var(--adv-grass-top) 56%,
+    var(--adv-sky-bottom) 36%,
+    var(--adv-grass-top) 58%,
     var(--adv-grass-bottom) 100%
   );
 }
@@ -170,18 +170,19 @@ body.light-mode .pixel-tree::before {
 /* Treasure chest positioned cleanly at the far right end of the path */
 .adv-chest {
   position: absolute;
-  bottom: 26px;
+  bottom: 28px;
   right: 24px;
   width: 58px;
   height: auto;
   image-rendering: pixelated;
   z-index: 8;
   filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.4));
+  transform-origin: bottom center;
   transition: transform 0.2s ease;
 }
 
 .adv-chest.chest-bounce {
-  animation: chestBounce 0.45s ease;
+  animation: chestBounce 0.48s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .adv-banner-container {
@@ -189,9 +190,9 @@ body.light-mode .pixel-tree::before {
   z-index: 5;
   width: 100%;
   max-width: 1240px;
-  min-height: 300px;
+  min-height: 316px;
   margin: 0 auto;
-  padding: 28px 24px 24px;
+  padding: 28px 24px 136px;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -240,8 +241,8 @@ body.light-mode .pixel-tree::before {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: 34px;
-  height: 92px;
+  bottom: 38px;
+  height: 96px;
   z-index: 9;
   pointer-events: none;
 }
@@ -249,31 +250,43 @@ body.light-mode .pixel-tree::before {
 .adv-character-wrapper {
   position: absolute;
   bottom: 0;
-  left: 56%;
+  left: 0;
   display: flex;
   align-items: flex-end;
   cursor: pointer;
   pointer-events: auto;
   will-change: transform;
   user-select: none;
+  border-radius: 10px;
+}
+
+.adv-character-wrapper:focus-visible {
+  outline: 3px solid var(--w3-green-bright);
+  outline-offset: 4px;
 }
 
 .adv-character {
   width: 70px;
   height: auto;
+  flex-shrink: 0;
   image-rendering: pixelated;
   filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.35));
   transform-origin: bottom center;
-  transition: transform 0.18s ease;
+  transition: transform 0.16s ease;
 }
 
-/* Continuous walking bob animation while Lynx is moving */
-.adv-character-wrapper.is-walking .adv-character {
-  animation: lynxStep 0.42s steps(2, end) infinite;
-}
-
+/* Facing direction applies ONLY to the sprite image, never the speech bubble */
 .adv-character-wrapper.facing-left .adv-character {
-  animation: lynxStepLeft 0.42s steps(2, end) infinite;
+  transform: scaleX(-1);
+}
+
+/* Continuous natural step-bobbing while Lynx is walking */
+.adv-character-wrapper.is-walking:not(.is-paused) .adv-character {
+  animation: lynxStep 0.48s ease-in-out infinite;
+}
+
+.adv-character-wrapper.is-walking.facing-left:not(.is-paused) .adv-character {
+  animation: lynxStepLeft 0.48s ease-in-out infinite;
 }
 
 .adv-character-wrapper.is-paused .adv-character {
@@ -284,8 +297,13 @@ body.light-mode .pixel-tree::before {
   transform: scaleX(-1);
 }
 
+/* Jump animation preserves facing direction cleanly */
 .adv-character-wrapper.is-jumping .adv-character {
-  animation: lynxJump 0.42s ease-out !important;
+  animation: lynxJump 0.44s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+.adv-character-wrapper.facing-left.is-jumping .adv-character {
+  animation: lynxJumpLeft 0.44s cubic-bezier(0.22, 1, 0.36, 1) !important;
 }
 
 .adv-speech-bubble {
@@ -302,11 +320,15 @@ body.light-mode .pixel-tree::before {
   margin-bottom: 16px;
   box-shadow: 3px 3px 0 #111111;
   white-space: nowrap;
-  transition: transform 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
-.adv-character-wrapper:hover .adv-speech-bubble {
+.adv-character-wrapper:hover .adv-speech-bubble,
+.adv-character-wrapper:focus-visible .adv-speech-bubble {
   transform: translateY(-2px);
+  box-shadow: 4px 5px 0 #111111;
 }
 
 .adv-speech-bubble::before {
@@ -336,8 +358,14 @@ body.light-mode .pixel-tree::before {
   100% {
     transform: translateY(0) rotate(0deg);
   }
-  50% {
+  25% {
     transform: translateY(-5px) rotate(2.5deg);
+  }
+  50% {
+    transform: translateY(-1px) rotate(0deg);
+  }
+  75% {
+    transform: translateY(-5px) rotate(-2deg);
   }
 }
 
@@ -346,36 +374,64 @@ body.light-mode .pixel-tree::before {
   100% {
     transform: scaleX(-1) translateY(0) rotate(0deg);
   }
-  50% {
+  25% {
     transform: scaleX(-1) translateY(-5px) rotate(2.5deg);
+  }
+  50% {
+    transform: scaleX(-1) translateY(-1px) rotate(0deg);
+  }
+  75% {
+    transform: scaleX(-1) translateY(-5px) rotate(-2deg);
   }
 }
 
 @keyframes lynxJump {
   0% {
-    transform: translateY(0);
+    transform: translateY(0) scaleY(0.92);
   }
-  45% {
-    transform: translateY(-18px);
+  42% {
+    transform: translateY(-20px) scaleY(1.06);
+  }
+  82% {
+    transform: translateY(1px) scaleY(0.96);
   }
   100% {
-    transform: translateY(0);
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+@keyframes lynxJumpLeft {
+  0% {
+    transform: scaleX(-1) translateY(0) scaleY(0.92);
+  }
+  42% {
+    transform: scaleX(-1) translateY(-20px) scaleY(1.06);
+  }
+  82% {
+    transform: scaleX(-1) translateY(1px) scaleY(0.96);
+  }
+  100% {
+    transform: scaleX(-1) translateY(0) scaleY(1);
   }
 }
 
 @keyframes chestBounce {
   0%,
   100% {
-    transform: scale(1);
+    transform: scale(1) rotate(0deg);
   }
-  40% {
-    transform: scale(1.14) translateY(-5px);
+  30% {
+    transform: scale(1.16, 0.94) translateY(-6px) rotate(-4deg);
+  }
+  65% {
+    transform: scale(0.96, 1.06) translateY(-2px) rotate(3deg);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .adv-character-wrapper.is-walking .adv-character,
-  .adv-character-wrapper.facing-left .adv-character {
+  .adv-character-wrapper.is-walking.facing-left .adv-character,
+  .adv-chest.chest-bounce {
     animation: none;
   }
 }
@@ -397,7 +453,7 @@ body.light-mode .pixel-tree::before {
     align-items: center;
     text-align: center;
     min-height: 390px;
-    padding: 30px 18px 24px;
+    padding: 32px 18px 148px;
   }
 
   .adv-banner-content {
@@ -415,10 +471,6 @@ body.light-mode .pixel-tree::before {
     transform-origin: bottom right;
   }
 
-  .adv-character-wrapper {
-    left: 24px;
-  }
-
   .adv-chest {
     right: 16px;
     width: 50px;
@@ -428,6 +480,10 @@ body.light-mode .pixel-tree::before {
 @media (max-width: 540px) {
   .adv-banner-section {
     min-height: 410px;
+  }
+
+  .adv-banner-container {
+    padding: 28px 14px 144px;
   }
 
   .adv-trees {
@@ -453,5 +509,43 @@ body.light-mode .pixel-tree::before {
   .adv-store-buttons .store-btn {
     padding: 7px 11px;
     min-height: 42px;
+  }
+}
+
+@media (max-width: 400px) {
+  .adv-banner-container {
+    padding: 26px 12px 136px;
+  }
+
+  .adv-character {
+    width: 50px;
+  }
+
+  .adv-speech-bubble {
+    font-size: 9.5px;
+    padding: 5px 8px;
+    margin-left: 8px;
+    margin-bottom: 10px;
+    border-width: 2px;
+    box-shadow: 2px 2px 0 #111111;
+  }
+
+  .adv-speech-bubble::before {
+    left: -10px;
+    border-top-width: 6px;
+    border-bottom-width: 6px;
+    border-right-width: 8px;
+  }
+
+  .adv-speech-bubble::after {
+    left: -7px;
+    border-top-width: 5px;
+    border-bottom-width: 5px;
+    border-right-width: 7px;
+  }
+
+  .adv-chest {
+    width: 40px;
+    right: 8px;
   }
 }

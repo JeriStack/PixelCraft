@@ -26,7 +26,7 @@
   display: block;
   font-size: 12px;
   font-weight: 800;
-  color: var(--w3-green-bright);
+  color: var(--w3-green-text);
   letter-spacing: 2px;
   margin-bottom: 12px;
   text-transform: uppercase;
@@ -66,7 +66,8 @@
   transition:
     background-color 0.2s ease,
     border-color 0.2s ease,
-    transform 0.15s ease;
+    transform 0.15s ease,
+    box-shadow 0.2s ease;
   cursor: pointer;
   border: 1px solid transparent;
 }
@@ -75,13 +76,18 @@
   transform: translateY(-1px);
 }
 
+.cert-btn:active {
+  transform: translateY(0);
+}
+
 .cert-btn.btn-primary {
-  background-color: var(--w3-green);
+  background-color: var(--w3-green-btn);
   color: #ffffff;
 }
 
 .cert-btn.btn-primary:hover {
-  background-color: var(--w3-green-hover);
+  background-color: var(--w3-green-btn-hover);
+  box-shadow: 0 6px 14px rgba(3, 133, 84, 0.26);
 }
 
 .cert-btn.btn-secondary {
@@ -92,6 +98,7 @@
 
 .cert-btn.btn-secondary:hover {
   background-color: var(--bg-card-hover);
+  border-color: var(--w3-green);
 }
 
 .cert-right {
@@ -109,11 +116,15 @@
   max-width: 340px;
   text-align: center;
   box-shadow: var(--card-shadow);
-  transition: transform 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
 }
 
 .cert-card:hover {
   transform: translateY(-4px);
+  border-color: rgba(4, 170, 109, 0.35);
 }
 
 .cert-badge {
@@ -174,5 +185,15 @@
 
   .cert-buttons {
     justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .certificates-section {
+    padding: 56px 14px 64px;
+  }
+
+  .cert-card {
+    padding: 30px 20px 20px;
   }
 }

@@ -37,3 +37,13 @@
     padding: 64px 18px 72px;
   }
 }
+
+@media (max-width: 480px) {
+  .practice-section {
+    padding: 56px 14px 64px;
+  }
+
+  .practice-buttons {
+    gap: 10px;
+  }
+}

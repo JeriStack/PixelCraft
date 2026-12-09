@@ -13,12 +13,18 @@
 
 ## Highlights & Features
 
-- **Dark & Light Mode Persistence**: Seamless theme switching with CSS custom properties (`:root` / `body.light-mode`), `aria-pressed` accessibility state, and `localStorage` persistence.
-- **Fully Responsive Navigation**: Adaptive desktop navigation bar with search and quick actions, automatic mobile header layout below `950px`, and a horizontally scrollable secondary language strip with smooth arrow controls.
-- **Learner Dashboard Overview**: Personalized greeting header, "Pick up where you left off" progress card, XP / streak / league stats card, and quick-action shortcuts.
-- **W3Schools Adventure App Showcase**: Two-column hero card featuring a custom CSS phone mockup, pixel-grid game map UI, and floating Lynx mascot animation (respects `prefers-reduced-motion`).
-- **Interactive UI Sections**: Language selector pills, syntax-highlighted code editor card, responsive All Languages grid, verified HTML Developer certificate card with custom inline SVG badge, W3Schools Spaces split code/preview browser mockup, Practice CTA, and an interactive Adventure Mode banner where clicking the Lynx toggles its movement.
-- **Zero-Dependency Static Architecture**: Works directly via local file preview or instant GitHub Pages deployment without a bundler.
+- **Dark & Light Mode Persistence**: Seamless theme switching with CSS custom properties (`:root` / `body.light-mode`), `aria-pressed` accessibility state, dynamic `<meta name="theme-color">` sync, and `localStorage` persistence.
+- **Interactive Desktop & Mobile Navigation**:
+  - Accessible mega-dropdown panels for **Tutorials**, **References**, **Exercises**, and **Certificates** with `aria-expanded`, `Escape` dismiss, and outside-click close, plus compact **More Options** and **Learner Profile** popovers.
+  - Slide-in **Mobile Navigation Drawer** with collapsible category accordions and a dedicated **Mobile Search Panel** below `980px`.
+  - **Live Interactive Search Dropdown** across tutorials, languages, tools, and page sections with match highlighting, keyboard navigation (`ArrowUp` / `ArrowDown` / `Enter` / `Escape`), and smooth scrolling to the selected section or card.
+  - Horizontally scrollable secondary language bar with smart left/right scroll arrows (click + keyboard accessible) and active language syncing.
+- **Learner Dashboard Overview**: Personalized greeting header, interactive "Pick up where you left off" progress card, XP / streak / league stats card, and keyboard-accessible quick-action links to Spaces, Practice, and Certificates.
+- **Interactive Learn Code Editor & Live Preview Modal**:
+  - Language selector pills (`HTML`, `CSS`, `JavaScript`, `Python`, `SQL`) with syntax-highlighted code snippets and a one-click **Copy Code** button featuring clipboard fallback and `"Copied!"` feedback.
+  - **"Try it Yourself" Live Preview Modal** with editable code, `Run »` (`Ctrl/Cmd + Enter`), `Reset`, `Copy`, and a sandboxed `<iframe sandbox="allow-scripts">` preview supporting live HTML/CSS rendering, JS console output, simulated Python output, and in-memory SQL queries.
+- **W3Schools Adventure App & Interactive Sections**: Custom CSS phone mockup with floating Lynx mascot, responsive All Languages grid, dynamic Certificates preview card with inline SVG badge, W3Schools Spaces split editor (`index.html` / `style.css` tabs with arrow-key tablist navigation and interactive live preview CTA), Practice coding challenge launcher, and an illustrated Adventure Mode banner with an animated walking Lynx.
+- **SEO & Zero-Dependency Static Architecture**: Full Open Graph / Twitter Card metadata, inline SVG favicon, skip-to-content link, and zero build tools—works directly over `file://` or instant GitHub Pages deployment.
 
 ---
 
@@ -33,11 +39,12 @@ PixelCraft/
 ├── .editorconfig                       # Consistent formatting settings across editors
 └── src/
     ├── scripts/
-    │   ├── theme.js                    # Dark/light theme toggle & localStorage sync
-    │   ├── navigation.js               # Secondary language bar smooth scroll controls
-    │   ├── learn.js                    # Interactive tutorial language switcher & code preview
-    │   ├── spaces.js                   # W3Schools Spaces editor file tab switcher
-    │   └── adventure.js                # Adventure Mode Lynx click animation
+    │   ├── theme.js                    # Dark/light theme toggle, theme-color sync & localStorage persistence
+    │   ├── learn.js                    # Tutorial language switcher, Copy Code button & Try it Yourself live modal
+    │   ├── menus.js                    # Top nav dropdowns, mobile drawer, live search & page-wide interactions
+    │   ├── navigation.js               # Secondary language bar smart scroll arrows & language shortcuts
+    │   ├── spaces.js                   # W3Schools Spaces accessible file tabs & interactive preview CTA
+    │   └── adventure.js                # Adventure Mode Lynx patrol animation & click/keyboard jump
     └── styles/
         ├── main.css                    # Stylesheet entrypoint importing partials in cascade order
         ├── base/
@@ -46,6 +53,7 @@ PixelCraft/
         │   └── animations.css          # Keyframes (fadeIn, slideUp, float) & reduced-motion
         ├── layout/
         │   ├── navigation.css          # Sticky top desktop/mobile nav & secondary language bar
+        │   ├── menus.css               # Dropdowns, popovers, mobile drawer, live search, copy & Try-it modal
         │   └── footer.css              # Multi-column footer & responsive layout
         └── sections/
             ├── dashboard.css           # Hero dashboard, continue card, stats & action cards

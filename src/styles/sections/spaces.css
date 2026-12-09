@@ -71,6 +71,7 @@
 
 .address-bar {
   flex: 1;
+  min-width: 0;
   height: 26px;
   background-color: var(--spaces-address-bg);
   border-radius: 13px;
@@ -109,7 +110,7 @@
 .tab {
   padding: 0 14px;
   font-size: 11.5px;
-  color: #8b949e;
+  color: var(--spaces-tab-text);
   font-family: Consolas, "Courier New", monospace;
   background: transparent;
   border: none;
@@ -123,7 +124,12 @@
 }
 
 .tab:hover {
-  color: #e2e8f0;
+  color: #ffffff;
+}
+
+.tab:focus-visible {
+  outline: 2.5px solid var(--w3-green-bright);
+  outline-offset: -3px;
 }
 
 .tab.active {
@@ -138,6 +144,13 @@
   font-size: 12.5px;
   line-height: 1.65;
   flex: 1;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* Keep Spaces syntax tags high-contrast on dark editor in both themes */
+.spaces-code .code-pink {
+  color: var(--spaces-code-tag);
 }
 
 .code-white {
@@ -176,7 +189,7 @@
 }
 
 .preview-heading {
-  color: var(--w3-green);
+  color: var(--w3-green-text);
   margin: 0 0 8px;
   font-size: 20px;
   font-weight: 800;
@@ -190,18 +203,21 @@
 
 .preview-cta {
   display: inline-block;
-  background-color: var(--w3-green);
+  background-color: var(--w3-green-btn);
   color: #ffffff;
   padding: 7px 15px;
   border-radius: 5px;
   text-decoration: none;
   font-size: 12.5px;
   font-weight: 700;
-  transition: background-color 0.15s ease;
+  transition:
+    background-color 0.15s ease,
+    transform 0.15s ease;
 }
 
 .preview-cta:hover {
-  background-color: var(--w3-green-hover);
+  background-color: var(--w3-green-btn-hover);
+  transform: translateY(-1px);
 }
 
 @media (max-width: 920px) {
@@ -237,5 +253,24 @@
   .spaces-editor {
     border-right: none;
     border-bottom: 1px solid var(--border-color);
+  }
+}
+
+@media (max-width: 480px) {
+  .spaces-section {
+    padding: 56px 14px;
+  }
+
+  .spaces-features {
+    gap: 10px 14px;
+  }
+
+  .spaces-code {
+    font-size: 12px;
+    padding: 14px 12px;
+  }
+
+  .preview-content {
+    padding: 20px 16px;
   }
 }

@@ -29,15 +29,26 @@ a {
 }
 
 button,
-input {
+input,
+select,
+textarea {
   font: inherit;
 }
 
 button:focus-visible,
 a:focus-visible,
-input:focus-visible {
-  outline: 3px solid var(--w3-green);
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:not([tabindex="-1"]):focus-visible {
+  outline: 2.5px solid var(--focus-ring);
   outline-offset: 2px;
+}
+
+section[id],
+main[id],
+.lang-card {
+  scroll-margin-top: 108px;
 }
 
 img {

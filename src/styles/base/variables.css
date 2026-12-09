@@ -6,10 +6,14 @@
   /* Core Brand & Surfaces (Dark Mode Default) */
   --w3-green: #04aa6d;
   --w3-green-hover: #059862;
+  --w3-green-btn: #038554;
+  --w3-green-btn-hover: #026e45;
   --w3-green-bright: #10b981;
+  --w3-green-text: #10b981;
   --w3-light-green: #d5f5e3;
-  --w3-purple: #9763f6;
-  --w3-purple-hover: #834ce8;
+  --w3-purple: #7b42e8;
+  --w3-purple-hover: #6930d9;
+  --focus-ring: #10b981;
 
   /* Navigation */
   --bg-top-nav: #1d2a35;
@@ -23,7 +27,7 @@
   --bg-dashboard: #0d1721;
   --bg-dashboard-card: #1e2731;
   --bg-dashboard-card-hover: #27323f;
-  --border-dashboard-card: rgba(255, 255, 255, 0.08);
+  --border-dashboard-card: rgba(255, 255, 255, 0.09);
 
   /* Page Surfaces (Alternating Sections) */
   --bg-dark: #0d1721;
@@ -31,20 +35,21 @@
   --bg-section-contrast: #0d1721;
   --bg-card: #15202b;
   --bg-card-hover: #1c2b3a;
-  --border-color: #2b3b4b;
-  --card-border-subtle: rgba(255, 255, 255, 0.07);
+  --border-color: #314456;
+  --card-border-subtle: rgba(255, 255, 255, 0.08);
   --card-shadow: 0 18px 40px rgba(0, 0, 0, 0.38);
+  --card-shadow-hover: 0 14px 28px rgba(0, 0, 0, 0.28);
 
   /* Typography */
   --text-light: #f1f5f9;
-  --text-muted: #9fb0c0;
+  --text-muted: #a4b5c5;
   --font-family: "Source Sans Pro", "Segoe UI", Arial, sans-serif;
 
   /* Adventure Hero */
   --bg-adventure-outer: #0d1721;
   --hero-bg-start: #142d3f;
   --hero-bg-end: #18364b;
-  --hero-border: rgba(255, 255, 255, 0.08);
+  --hero-border: rgba(255, 255, 255, 0.09);
   --text-primary: #ffffff;
   --text-secondary: #c5d6e3;
   --accent: #10b981;
@@ -54,19 +59,21 @@
   /* Code Editor (Learn Section) */
   --editor-shell-bg: #38444d;
   --editor-body-bg: #15202b;
-  --editor-title-color: #cbd5e1;
+  --editor-title-color: #d5dee8;
   --code-tag: #ff9999;
-  --code-attr: #c5a5c5;
+  --code-attr: #d2b4de;
   --code-val: #88ccbb;
   --code-text: #f1f5f9;
-  --code-comment: #8b949e;
+  --code-comment: #9aa6b2;
 
   /* Spaces Mockup */
   --spaces-header-bg: #15202b;
   --spaces-address-bg: #0d1721;
-  --spaces-address-text: #94a3b8;
+  --spaces-address-text: #a4b5c5;
   --spaces-editor-bg: #111820;
   --spaces-tab-inactive: #0d131a;
+  --spaces-tab-text: #9fb0c0;
+  --spaces-code-tag: #ff9999;
   --spaces-preview-bg: #15202b;
   --spaces-preview-header: #1a2634;
   --spaces-preview-text: #cbd5e1;
@@ -86,6 +93,10 @@
 body.light-mode {
   color-scheme: light;
 
+  /* Accessible Light-Surface Brand Accents */
+  --w3-green-text: #047857;
+  --focus-ring: #047857;
+
   /* Navigation */
   --bg-top-nav: #ffffff;
   --text-top-nav: #111111;
@@ -98,7 +109,7 @@ body.light-mode {
   --bg-dashboard: #282a35;
   --bg-dashboard-card: #373943;
   --bg-dashboard-card-hover: #434652;
-  --border-dashboard-card: rgba(255, 255, 255, 0.08);
+  --border-dashboard-card: rgba(255, 255, 255, 0.1);
 
   /* Page Surfaces (Alternating Sections) */
   --bg-dark: #ffffff;
@@ -106,32 +117,33 @@ body.light-mode {
   --bg-section-contrast: #ffffff;
   --bg-card: #ffffff;
   --bg-card-hover: #f3f4f6;
-  --border-color: #dcdde1;
-  --card-border-subtle: rgba(15, 23, 42, 0.08);
+  --border-color: #cbd5e1;
+  --card-border-subtle: rgba(15, 23, 42, 0.1);
   --card-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+  --card-shadow-hover: 0 14px 28px rgba(15, 23, 42, 0.11);
 
   /* Typography */
   --text-light: #161c24;
-  --text-muted: #55606e;
+  --text-muted: #4b5563;
 
   /* Adventure Hero */
   --bg-adventure-outer: #ffffff;
   --hero-bg-start: #e8f2fd;
   --hero-bg-end: #dfeefc;
-  --hero-border: rgba(22, 28, 36, 0.05);
+  --hero-border: rgba(22, 28, 36, 0.08);
   --text-primary: #161c24;
   --text-secondary: #263b57;
-  --accent: #04aa6d;
+  --accent: #047857;
 
   /* Code Editor (Learn Section) */
   --editor-shell-bg: #e7e9eb;
   --editor-body-bg: #ffffff;
-  --editor-title-color: #4b5563;
+  --editor-title-color: #374151;
   --code-tag: #a31515;
-  --code-attr: #c0392b;
+  --code-attr: #b83227;
   --code-val: #0451a5;
   --code-text: #111111;
-  --code-comment: #6b7280;
+  --code-comment: #57606a;
 
   /* Spaces Mockup */
   --spaces-header-bg: #f4f5f7;
@@ -139,9 +151,11 @@ body.light-mode {
   --spaces-address-text: #4b5563;
   --spaces-editor-bg: #1e2029;
   --spaces-tab-inactive: #161821;
+  --spaces-tab-text: #a4b5c5;
+  --spaces-code-tag: #ff9999;
   --spaces-preview-bg: #ffffff;
   --spaces-preview-header: #f8f9fa;
-  --spaces-preview-text: #555555;
+  --spaces-preview-text: #4b5563;
 
   /* Adventure Banner */
   --adv-sky-top: #dce9ef;
@@ -150,7 +164,7 @@ body.light-mode {
   --adv-grass-bottom: #73994b;
   --adv-path-bg: #c9ccd1;
   --adv-path-border: #787d84;
-  --adv-eyebrow: #b56c1d;
+  --adv-eyebrow: #8a4b08;
   --adv-title: #111111;
-  --adv-desc: #2f3b48;
+  --adv-desc: #24303c;
 }
