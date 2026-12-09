@@ -35,6 +35,8 @@ PixelCraft/
     ├── scripts/
     │   ├── theme.js                    # Dark/light theme toggle & localStorage sync
     │   ├── navigation.js               # Secondary language bar smooth scroll controls
+    │   ├── learn.js                    # Interactive tutorial language switcher & code preview
+    │   ├── spaces.js                   # W3Schools Spaces editor file tab switcher
     │   └── adventure.js                # Adventure Mode Lynx click animation
     └── styles/
         ├── main.css                    # Stylesheet entrypoint importing partials in cascade order

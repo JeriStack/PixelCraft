@@ -1,12 +1,13 @@
 (() => {
   const THEME_STORAGE_KEY = "theme";
   const LIGHT_MODE_CLASS = "light-mode";
-  const themeToggle = document.querySelector(".theme-toggle");
+  const themeToggles = document.querySelectorAll(".theme-toggle");
 
-  const updateThemeToggleState = () => {
-    if (!themeToggle) return;
+  const updateThemeToggleStates = () => {
     const isLightMode = document.body.classList.contains(LIGHT_MODE_CLASS);
-    themeToggle.setAttribute("aria-pressed", String(isLightMode));
+    themeToggles.forEach((toggle) => {
+      toggle.setAttribute("aria-pressed", String(isLightMode));
+    });
   };
 
   const applyStoredTheme = () => {
@@ -25,13 +26,13 @@
       document.body.classList.add(LIGHT_MODE_CLASS);
     }
 
-    updateThemeToggleState();
+    updateThemeToggleStates();
   };
 
   applyStoredTheme();
 
-  if (themeToggle) {
-    themeToggle.addEventListener("click", (event) => {
+  themeToggles.forEach((toggle) => {
+    toggle.addEventListener("click", (event) => {
       event.preventDefault();
 
       const isLightMode = document.body.classList.toggle(LIGHT_MODE_CLASS);
@@ -48,7 +49,7 @@
         );
       }
 
-      updateThemeToggleState();
+      updateThemeToggleStates();
     });
-  }
+  });
 })();

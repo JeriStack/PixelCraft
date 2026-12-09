@@ -1,11 +1,14 @@
 /* ===== GLOBAL STYLES & RESET ===== */
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -14,6 +17,11 @@ body {
   background-color: var(--bg-dark);
   color: var(--text-light);
   min-height: 100vh;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
 }
 
 a {
@@ -34,4 +42,5 @@ input:focus-visible {
 
 img {
   max-width: 100%;
+  display: block;
 }

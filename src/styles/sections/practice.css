@@ -2,8 +2,8 @@
 
 .practice-section {
   width: 100%;
-  background-color: var(--bg-dark);
-  padding: 100px 24px;
+  background-color: var(--bg-section-alt);
+  padding: 84px 24px 92px;
   display: flex;
   justify-content: center;
   text-align: center;
@@ -11,22 +11,29 @@
 
 .practice-container {
   width: 100%;
-  max-width: 800px;
+  max-width: 780px;
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
 .practice-desc {
-  font-size: 18px;
+  font-size: 16px;
   color: var(--text-muted);
-  font-weight: 700;
-  margin: 0 0 40px;
+  font-weight: 500;
+  margin: 0 0 32px;
+  line-height: 1.6;
 }
 
 .practice-buttons {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 15px;
+  gap: 12px;
+}
+
+@media (max-width: 600px) {
+  .practice-section {
+    padding: 64px 18px 72px;
+  }
 }
