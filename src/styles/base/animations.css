@@ -49,6 +49,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   .fade-in,
   .slide-up,
   .slide-up-delayed,

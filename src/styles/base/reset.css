@@ -1,11 +1,14 @@
 /* ===== GLOBAL STYLES & RESET ===== */
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -14,6 +17,11 @@ body {
   background-color: var(--bg-dark);
   color: var(--text-light);
   min-height: 100vh;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
 }
 
 a {
@@ -21,17 +29,29 @@ a {
 }
 
 button,
-input {
+input,
+select,
+textarea {
   font: inherit;
 }
 
 button:focus-visible,
 a:focus-visible,
-input:focus-visible {
-  outline: 3px solid var(--w3-green);
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:not([tabindex="-1"]):focus-visible {
+  outline: 2.5px solid var(--focus-ring);
   outline-offset: 2px;
+}
+
+section[id],
+main[id],
+.lang-card {
+  scroll-margin-top: 108px;
 }
 
 img {
   max-width: 100%;
+  display: block;
 }
