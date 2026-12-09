@@ -1,0 +1,492 @@
+/* ===== TOP NAVIGATION ===== */
+
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 65px;
+  padding: 0 12px;
+  background-color: #ffffff;
+  color: #111111;
+  gap: 8px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.desktop-flex {
+  display: flex;
+  align-items: center;
+  min-height: 65px;
+}
+
+.nav-left {
+  flex: 0 1 auto;
+}
+
+.nav-left a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 65px;
+  padding: 0 12px;
+  color: #111111;
+  text-decoration: none;
+  white-space: nowrap;
+  font-size: 17px;
+}
+
+.nav-left a:hover {
+  background-color: var(--w3-green);
+  color: #ffffff;
+}
+
+.nav-left .logo {
+  padding: 0 12px;
+}
+
+.nav-left .logo:hover {
+  background-color: transparent;
+}
+
+.logo img {
+  display: block;
+  height: 35px;
+  width: 110px;
+  object-fit: contain;
+}
+
+.nav-center {
+  flex: 1 1 220px;
+  justify-content: flex-start;
+  padding-left: 20px;
+  min-width: 120px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 240px;
+  height: 42px;
+  padding: 0 14px;
+  border: 1px solid #cccccc;
+  border-radius: 25px;
+  background-color: #ffffff;
+}
+
+.search-bar input {
+  width: 100%;
+  min-width: 0;
+  padding: 8px 4px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #111111;
+}
+
+.search-bar input::placeholder {
+  color: #777777;
+}
+
+.search-bar i {
+  flex-shrink: 0;
+  color: #555555;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 8px;
+  color: #111111;
+  text-decoration: none;
+  font-size: 21px;
+}
+
+.more-options-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111111;
+  text-decoration: none;
+  font-size: 21px;
+  padding: 0 8px;
+}
+
+.nav-right {
+  flex: 0 1 auto;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.nav-right .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 10px;
+  color: #111111;
+  text-decoration: none;
+  white-space: nowrap;
+  font-size: 16px;
+  border-radius: 20px;
+}
+
+.nav-right .nav-link:hover {
+  background-color: #eeeeee;
+}
+
+.badge-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  margin-right: 22px;
+}
+
+.badge.new {
+  position: absolute;
+  top: -8px;
+  right: -28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 5px;
+  border-radius: 8px;
+  background-color: #ffb300;
+  color: #000000;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.paid-courses-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 20px;
+  margin: 0 6px;
+  border-radius: 25px;
+  background-color: #9370db;
+  color: #ffffff;
+  text-decoration: none;
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+.paid-courses-btn:hover {
+  background-color: #805ad5;
+}
+
+.profile-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0 8px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.profile-avatar img {
+  display: block;
+  width: 36px;
+  height: 36px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.avatar-caret {
+  font-size: 11px;
+}
+
+.mobile-nav {
+  display: none;
+}
+
+/* ===== SECONDARY LANGUAGE NAVIGATION ===== */
+
+.secondary-nav {
+  position: sticky;
+  top: 65px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 45px;
+  overflow: hidden;
+  background-color: var(--bg-nav-dark);
+  z-index: 999;
+}
+
+.nav-scroll {
+  display: flex;
+  align-items: stretch;
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-left: 8px;
+  scrollbar-width: none;
+  white-space: nowrap;
+}
+
+.nav-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-scroll a {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 0 15px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.nav-scroll a:hover {
+  background-color: #000000;
+}
+
+.scroll-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  height: 100%;
+  padding: 0 14px;
+  background-color: var(--bg-nav-dark);
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* ===== RESPONSIVE NAVIGATION ===== */
+
+@media (max-width: 1100px) {
+  .nav-left a {
+    padding: 0 8px;
+    font-size: 15px;
+  }
+
+  .nav-right .nav-link {
+    padding: 10px 7px;
+    font-size: 14px;
+  }
+
+  .paid-courses-btn {
+    padding: 10px 13px;
+    margin: 0 3px;
+    font-size: 14px;
+  }
+
+  .search-bar {
+    max-width: 190px;
+  }
+}
+
+@media (max-width: 950px) {
+  /* Keep the header visible; hide only desktop navigation. */
+  .top-nav {
+    display: flex;
+    min-height: 65px;
+    padding: 0;
+    background-color: #ffffff;
+  }
+
+  .top-nav > .desktop-flex {
+    display: none !important;
+  }
+
+  .top-nav > .mobile-nav {
+    display: flex;
+  }
+
+  .mobile-nav {
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-width: 0;
+    height: 65px;
+    padding: 0 14px;
+    background-color: #ffffff;
+    color: #111111;
+  }
+
+  .mobile-nav-left,
+  .mobile-nav-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .mobile-nav .logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    margin-right: 8px;
+  }
+
+  .mobile-nav .logo img {
+    width: auto;
+    height: 35px;
+  }
+
+  .mobile-icon {
+    font-size: 22px;
+    color: #111111;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+  }
+
+  .mobile-promo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    padding: 0;
+  }
+
+  .mobile-promo::after {
+    position: absolute;
+    top: -6px;
+    right: -8px;
+    padding: 3px 6px;
+    border-radius: 10px;
+    background-color: #ffc107;
+    color: #111111;
+    content: "NEW";
+    font-size: 9px;
+    font-weight: 800;
+  }
+
+  .mobile-promo img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+  }
+
+  .mobile-user-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background-color: var(--w3-green);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+  }
+
+  .mobile-nav > .profile-avatar {
+    flex-shrink: 0;
+    padding: 0;
+  }
+
+  .mobile-nav .profile-avatar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .mobile-nav .profile-avatar img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+  }
+
+  .avatar-caret-wrapper {
+    position: absolute;
+    bottom: -2px;
+    right: -4px;
+    background: #f1f1f1;
+    border-radius: 50%;
+    width: 14px;
+    height: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9px;
+    color: #111;
+  }
+
+  .secondary-nav {
+    height: 42px;
+  }
+
+  .nav-scroll a {
+    padding: 0 12px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 600px) {
+  .mobile-nav {
+    gap: 9px;
+    padding: 0 8px;
+  }
+
+  .mobile-nav .logo img {
+    height: 30px;
+  }
+
+  .mobile-nav-left,
+  .mobile-nav-right {
+    gap: 12px;
+  }
+
+  .mobile-icon {
+    font-size: 20px;
+  }
+
+  .mobile-promo img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .mobile-user-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+  }
+
+  .mobile-nav .profile-avatar img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .secondary-nav {
+    height: 40px;
+  }
+
+  .nav-scroll {
+    padding-left: 4px;
+  }
+
+  .nav-scroll a {
+    padding: 0 11px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .mobile-nav {
+    padding: 0 5px;
+  }
+
+  .mobile-nav-left,
+  .mobile-nav-right {
+    gap: 8px;
+  }
+
+  .mobile-promo {
+    display: none;
+  }
+}

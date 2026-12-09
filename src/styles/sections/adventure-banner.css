@@ -1,0 +1,255 @@
+/* ===== ADVENTURE BANNER SECTION ===== */
+
+.adv-banner-section {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  height: 320px;
+}
+
+.adv-sky {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 220px;
+  background-color: #dcece8;
+}
+
+.adv-ground {
+  position: absolute;
+  top: 220px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #79a855;
+}
+
+.adv-path {
+  position: absolute;
+  top: 240px;
+  left: 0;
+  right: 0;
+  height: 28px;
+  background: #cecece;
+  border-top: 4px solid #787878;
+  border-bottom: 4px solid #787878;
+}
+
+.adv-banner-container {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  display: flex;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.adv-banner-content {
+  flex: 1;
+  max-width: 500px;
+}
+
+.adv-eyebrow {
+  color: #b56c1d;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.adv-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #000;
+  margin: 0 0 10px;
+}
+
+.adv-desc {
+  font-size: 16px;
+  color: #333;
+  margin: 0 0 20px;
+}
+
+.adv-store-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.store-btn {
+  background-color: #000 !important;
+  color: #fff !important;
+  border-radius: 8px;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  transition:
+    transform 0.2s,
+    background-color 0.2s;
+  border: 1px solid #000 !important;
+}
+
+.store-btn:hover {
+  transform: translateY(-2px);
+  background-color: #222 !important;
+}
+
+.store-btn i {
+  font-size: 24px;
+}
+
+.store-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.store-small {
+  font-size: 9px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.store-large {
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.adv-scene {
+  position: relative;
+  flex: 1;
+}
+
+.adv-character-wrapper {
+  position: absolute;
+  bottom: 50px;
+  right: 250px;
+  display: flex;
+  align-items: flex-end;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.adv-character {
+  width: 80px;
+  height: auto;
+  image-rendering: pixelated;
+  z-index: 10;
+}
+
+.adv-speech-bubble {
+  background: #fff;
+  border: 4px solid #000;
+  padding: 12px 18px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 13px;
+  font-weight: bold;
+  color: #000;
+  position: relative;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  box-shadow: 4px 4px 0 #000;
+}
+
+.adv-speech-bubble::before {
+  content: "";
+  position: absolute;
+  left: -16px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-top: 10px solid transparent;
+  border-bottom: 10px solid transparent;
+  border-right: 12px solid #000;
+}
+
+.adv-speech-bubble::after {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+  border-right: 10px solid #fff;
+}
+
+.adv-chest {
+  position: absolute;
+  bottom: 50px;
+  right: 20px;
+  width: 60px;
+  image-rendering: pixelated;
+}
+
+.move-left {
+  transform: translateX(-300px);
+}
+
+@media (max-width: 900px) {
+  .adv-banner-section {
+    height: 500px;
+  }
+  .adv-sky {
+    height: 350px;
+  }
+  .adv-ground {
+    top: 350px;
+  }
+  .adv-path {
+    top: 380px;
+  }
+
+  .adv-banner-container {
+    flex-direction: column;
+  }
+  .adv-store-buttons {
+    gap: 6px;
+    justify-content: center;
+  }
+  .adv-store-buttons .store-btn:nth-child(3) {
+    display: none !important;
+  }
+  .store-btn {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+  .store-btn i {
+    font-size: 20px;
+  }
+  .store-small {
+    font-size: 8px;
+  }
+  .store-large {
+    font-size: 13px;
+  }
+  .adv-character-wrapper {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: 20px;
+  }
+  .adv-chest {
+    bottom: 20px;
+    right: 10px;
+  }
+  .move-left {
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .adv-character-wrapper {
+    right: 60%;
+  }
+}

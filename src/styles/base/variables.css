@@ -1,0 +1,33 @@
+/* ===== DESIGN TOKENS & THEME VARIABLES ===== */
+
+:root {
+  /* Core Palette */
+  --bg-dark: #282a35;
+  --bg-nav-dark: #1d2933;
+  --bg-card: #353844;
+  --bg-card-hover: #414451;
+  --w3-green: #04aa6d;
+  --w3-light-green: #d5f5e3;
+  --text-light: #ffffff;
+  --text-muted: #d0d0d0;
+  --border-color: #4a4e5d;
+  --font-family: "Source Sans Pro", "Segoe UI", Arial, sans-serif;
+
+  /* Adventure Hero Tokens */
+  --hero-bg: #e8f3ff;
+  --text-primary: #161c24;
+  --text-secondary: #263b57;
+  --accent: #087f5b;
+  --button-bg: #000000;
+  --radius: 28px;
+}
+
+body.light-mode {
+  --bg-dark: #f1f1f1;
+  --bg-nav-dark: #282a35;
+  --bg-card: #ffffff;
+  --bg-card-hover: #e0e0e0;
+  --text-light: #111111;
+  --text-muted: #555555;
+  --border-color: #cccccc;
+}

@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>W3Schools Dashboard Clone | PixelCraft Challenge</title>
+    <link rel="stylesheet" href="src/styles/main.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="top-nav">
+      <!-- Desktop Nav -->
+      <div class="nav-left desktop-flex">
+        <a href="#" class="logo">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/a/a0/W3Schools_logo.svg"
+            alt="W3Schools Logo"
+          />
+        </a>
+        <a href="#">Tutorials <i class="fa fa-caret-down"></i></a>
+        <a href="#">References <i class="fa fa-caret-down"></i></a>
+        <a href="#">Exercises <i class="fa fa-caret-down"></i></a>
+        <a href="#">Certificates <i class="fa fa-caret-down"></i></a>
+      </div>
+
+      <div class="nav-center desktop-flex">
+        <div class="search-bar">
+          <i class="fa fa-search"></i>
+          <input type="text" placeholder="Search..." />
+        </div>
+        <a href="#" class="more-options-toggle"
+          ><i class="fa-solid fa-ellipsis-vertical"></i
+        ></a>
+        <a
+          href="#"
+          class="theme-toggle"
+          aria-label="Toggle color theme"
+          aria-pressed="false"
+          title="Toggle color theme"
+          ><i class="fa-solid fa-circle-half-stroke"></i
+        ></a>
+      </div>
+
+      <div class="nav-right desktop-flex">
+        <a href="#" class="nav-link">Spaces</a>
+        <a href="#" class="nav-link">Upgrade</a>
+        <a href="#" class="nav-link"
+          ><span class="badge-wrapper"
+            >App <span class="badge new">NEW</span></span
+          ></a
+        >
+        <a href="#" class="paid-courses-btn">Paid Courses</a>
+        <div class="profile-avatar">
+          <img
+            src="https://pathfinder.w3schools.com/pathfinder/league/assets/images/companion/base/base_lynx.svg"
+            alt="Profile"
+          />
+        </div>
+      </div>
+
+      <!-- Mobile Nav -->
+      <div class="mobile-nav">
+        <div class="mobile-nav-left">
+          <a href="#" class="logo">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/a/a0/W3Schools_logo.svg"
+              alt="W3Schools Logo"
+            />
+          </a>
+          <a href="#" class="mobile-icon"><i class="fa fa-bars"></i></a>
+          <a href="#" class="mobile-icon"><i class="fa fa-search"></i></a>
+        </div>
+        <div class="mobile-nav-right">
+          <a href="#" class="mobile-promo">
+            <img
+              src="https://pathfinder.w3schools.com/pathfinder/league/assets/images/companion/base/base_lynx.svg"
+              alt="Promo"
+            />
+          </a>
+          <a href="#" class="mobile-user-btn"><i class="fa fa-user"></i></a>
+          <div class="profile-avatar">
+            <img
+              src="https://www.w3schools.com/adventure/img/mascot-lynx.png"
+              alt="Profile"
+            />
+            <span class="avatar-caret-wrapper">
+              <i class="fa fa-angle-down"></i>
+            </span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="secondary-nav">
+      <div class="scroll-arrow left-arrow">
+        <i class="fa fa-angle-left"></i>
+      </div>
+      <div class="nav-scroll">
+        <a href="#">HTML</a>
+        <a href="#">CSS</a>
+        <a href="#">JAVASCRIPT</a>
+        <a href="#">SQL</a>
+        <a href="#">PYTHON</a>
+        <a href="#">JAVA</a>
+        <a href="#">PHP</a>
+        <a href="#">C</a>
+        <a href="#">C++</a>
+        <a href="#">C#</a>
+        <a href="#">AWS</a>
+        <a href="#">W3.CSS</a>
+        <a href="#">HOW TO</a>
+        <a href="#">BOOTSTRAP</a>
+        <a href="#">REACT</a>
+        <a href="#">MYSQL</a>
+        <a href="#">JQUERY</a>
+        <a href="#">EXCEL</a>
+        <a href="#">XML</a>
+        <a href="#">DJANGO</a>
+        <a href="#">GO</a>
+        <a href="#">TYPESCRIPT</a>
+        <a href="#">NEXT.JS</a>
+        <a href="#">NODE.JS</a>
+        <a href="#">EXPRESS</a>
+        <a href="#">POSTGRESQL</a>
+        <a href="#">MONGODB</a>
+        <a href="#">TAILWIND CSS</a>
+        <a href="#">GIT</a>
+        <a href="#">DOCKER</a>
+        <a href="#">KUBERNETES</a>
+        <a href="#">GRAPHQL</a>
+        <a href="#">RUST</a>
+        <a href="#">KOTLIN</a>
+        <a href="#">SWIFT</a>
+        <a href="#">REDIS</a>
+        <a href="#">LINUX</a>
+      </div>
+      <div class="scroll-arrow right-arrow">
+        <i class="fa fa-angle-right"></i>
+      </div>
+    </nav>
+
+    <main class="dashboard-main">
+      <div class="dashboard-container">
+        <div class="main-column">
+          <div class="left-panel">
+            <h1>
+              Hi, Jeril Mark
+              <img
+                src="https://pathfinder.w3schools.com/pathfinder/league/assets/images/companion/base/base_lynx.svg"
+                alt="Lynx Avatar"
+                class="greeting-avatar"
+              />
+            </h1>
+            <p>Keep your streak alive and pick up right where you left off.</p>
+          </div>
+
+          <div class="continue-section">
+            <span class="pill-badge">PICK UP WHERE YOU LEFT OFF</span>
+
+            <div class="continue-card">
+              <div class="course-icon java-icon">
+                <i class="fa-brands fa-java" style="color: #e72121"></i>
+              </div>
+
+              <div class="course-info">
+                <h3>Java Tutorial</h3>
+                <div class="progress-bar-bg">
+                  <div class="progress-bar-fill" style="width: 15%"></div>
+                </div>
+              </div>
+
+              <button class="continue-btn">Continue</button>
+            </div>
+
+            <a href="#" class="dashboard-link">
+              <i class="fa-solid fa-table-columns"></i>
+              Go to your dashboard
+            </a>
+          </div>
+        </div>
+
+        <div class="right-panel">
+          <div class="stats-card">
+            <div class="stat-item">
+              <i class="fa-solid fa-bolt xp-icon"></i>
+              <span class="stat-value text-green">50</span>
+              <span class="stat-label">Total XP</span>
+            </div>
+
+            <div class="stat-divider"></div>
+
+            <div class="stat-item">
+              <i class="fa-solid fa-fire streak-icon"></i>
+              <span class="stat-value">1</span>
+              <span class="stat-label">Day streak</span>
+            </div>
+
+            <div class="stat-divider"></div>
+
+            <div class="stat-item">
+              <i class="fa-solid fa-medal league-icon"></i>
+              <span class="stat-value">Join</span>
+              <span class="stat-label">Weekly league</span>
+            </div>
+          </div>
+
+          <div class="action-cards">
+            <div class="action-card">
+              <i class="fa-solid fa-desktop text-green icon-large"></i>
+              <h4>Spaces</h4>
+              <p>Build &amp; Host</p>
+            </div>
+
+            <div class="action-card">
+              <i class="fa-solid fa-puzzle-piece text-green icon-large"></i>
+              <h4>Practice</h4>
+              <p>Weekly problem</p>
+            </div>
+
+            <div class="action-card">
+              <i class="fa-solid fa-award text-green icon-large"></i>
+              <h4>Certificates</h4>
+              <p>Get certified</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <section class="adventure-main fade-in">
+      <div class="adventure-hero">
+        <div class="hero-left slide-up">
+          <span class="hero-new-label">NEW</span>
+          <h1 class="hero-title">W3Schools<br />Adventure App</h1>
+          <p class="hero-desc">
+            The W3Schools Adventure app is here! Coding fundamentals as a<br />
+            game. Bite-sized lessons, streaks and XP.<br />
+            Free on iOS and Android.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#" class="store-btn">
+              <i
+                class="fa-brands fa-apple"
+                style="font-size: 32px; margin-right: 12px; margin-bottom: 4px"
+              ></i>
+              <div class="store-btn-text">
+                <span class="small-text">Download on the</span>
+                <span class="large-text">App Store</span>
+              </div>
+            </a>
+            <a href="#" class="store-btn">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg"
+                alt="Google Play"
+                style="
+                  width: 28px;
+                  height: 28px;
+                  margin-right: 12px;
+                  margin-left: 2px;
+                "
+              />
+              <div class="store-btn-text">
+                <span class="small-text">GET IT ON</span>
+                <span class="large-text">Google Play</span>
+              </div>
+            </a>
+            <a href="#" class="store-btn">
+              <svg
+                width="34"
+                height="34"
+                viewBox="0 0 32 32"
+                xmlns="http://www.w3schools.com/2000/svg"
+                shape-rendering="crispEdges"
+                style="margin-right: 10px"
+              >
+                <!-- Desktop base -->
+                <path d="M4 22 h24 v6 H4 z" fill="#c0c0c0" />
+                <path d="M6 24 h4 v2 H6 z" fill="#000" />
+                <path d="M11 25 h2 v1 h-2 z" fill="#000" />
+                <path d="M15 25 h2 v1 h-2 z" fill="#000" />
+                <!-- Monitor base & neck -->
+                <path d="M14 20 h4 v2 h-4 z" fill="#888" />
+                <!-- Monitor case -->
+                <path d="M6 6 h20 v14 H6 z" fill="#d0d0d0" />
+                <path d="M5 5 h22 v1 H5 z" fill="#f0f0f0" />
+                <path d="M5 5 h1 v16 H5 z" fill="#f0f0f0" />
+                <path d="M26 6 h1 v15 h-1 z" fill="#909090" />
+                <path d="M5 20 h22 v1 H5 z" fill="#909090" />
+                <!-- Screen -->
+                <path d="M8 8 h16 v10 H8 z" fill="#222" />
+                <!-- Screen content (green pixel prompt) -->
+                <path d="M10 10 h2 v2 h-2 z" fill="#4caf50" />
+                <path d="M12 10 h2 v2 h-2 z" fill="#4caf50" />
+                <path d="M12 12 h2 v2 h-2 z" fill="#4caf50" />
+                <path d="M10 14 h2 v2 h-2 z" fill="#4caf50" />
+              </svg>
+              <div class="store-btn-text">
+                <span class="small-text">TRY NOW IN</span>
+                <span class="large-text">Browser</span>
+              </div>
+            </a>
+          </div>
+
+          <a href="#" class="learn-more-link"
+            >Learn more about the app <i class="fa fa-angle-right"></i
+          ></a>
+        </div>
+
+        <div class="hero-right slide-up-delayed">
+          <div class="phone-mockup">
+            <div class="phone-screen">
+              <div class="game-ui-header">
+                <div class="game-ui-top">
+                  <div class="game-logo">
+                    <i class="fa-brands fa-python" style="color: #3776ab"></i>
+                  </div>
+                  <div class="game-stats">
+                    <span>XP 9265</span>
+                    <span><i class="fa-solid fa-fire"></i> 62</span>
+                    <span><i class="fa-solid fa-infinity"></i></span>
+                  </div>
+                </div>
+                <div class="game-ui-title">
+                  <div class="level-box">01</div>
+                  <div class="level-info">
+                    <div class="level-name">PYTHON THE ADVENTURE</div>
+                    <div class="level-lessons">15 lessons</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="game-map">
+                <img
+                  src="https://www.w3schools.com/adventure/img/screen-map.png"
+                  alt="Game Map"
+                  style="
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    display: block;
+                  "
+                />
+              </div>
+
+              <div class="game-ui-footer">
+                <button class="footer-btn">
+                  <i class="fa-solid fa-house"></i>
+                </button>
+                <button class="footer-btn">
+                  <i class="fa-solid fa-book"></i>
+                </button>
+                <button class="footer-btn">
+                  <i class="fa-solid fa-lightbulb"></i>
+                </button>
+                <button class="footer-btn">
+                  <i class="fa-solid fa-user"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Lynx Mascot -->
+            <img
+              class="hero-mascot floating"
+              src="https://www.w3schools.com/adventure/img/mascot-lynx.png"
+              alt="W3Schools Mascot Lynx"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHAT DO YOU WANT TO LEARN SECTION ===== -->
+    <section class="learn-section fade-in">
+      <div class="learn-container">
+        <div class="learn-header slide-up">
+          <span class="learn-eyebrow">TUTORIALS</span>
+          <h2 class="learn-title">What do you want to learn?</h2>
+          <p class="learn-desc">
+            Pick a language and start right away. Every tutorial is packed with
+            examples<br />
+            you can run and edit in your browser:
+          </p>
+        </div>
+
+        <div class="language-selector slide-up-delayed">
+          <button class="scroll-btn left-btn">
+            <i class="fa fa-angle-left"></i>
+          </button>
+          <div class="language-pills">
+            <button class="pill active">
+              <i class="fa-brands fa-html5" style="color: #e34f26"></i> HTML
+            </button>
+            <button class="pill">
+              <i class="fa-brands fa-css3-alt" style="color: #1572b6"></i> CSS
+            </button>
+            <button class="pill">
+              <i class="fa-brands fa-js" style="color: #f7df1e"></i> JavaScript
+            </button>
+            <button class="pill">
+              <i class="fa-brands fa-python" style="color: #3776ab"></i> Python
+            </button>
+            <button class="pill">
+              <i class="fa-solid fa-database" style="color: #336791"></i> SQL
+            </button>
+          </div>
+          <button class="scroll-btn right-btn">
+            <i class="fa fa-angle-right"></i>
+          </button>
+        </div>
+
+        <div class="code-editor-card slide-up-delayed">
+          <div class="editor-header">
+            <div class="window-controls">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="editor-title">HTML example</div>
+          </div>
+          <div class="editor-body">
+            <div class="code-content"><span class="code-gray">&lt;!DOCTYPE html&gt;</span><br /><span class="code-pink">&lt;html&gt;</span><br /><span class="code-pink">&lt;head&gt;</span><br /><span class="code-pink">&lt;title&gt;</span><span class="code-black">HTML Tutorial</span><span class="code-pink">&lt;/title&gt;</span><br /><span class="code-pink">&lt;/head&gt;</span><br /><span class="code-pink">&lt;body&gt;</span><br /><br /><span class="code-pink">&lt;h1&gt;</span><span class="code-black">This is a heading</span><span class="code-pink">&lt;/h1&gt;</span><br /><span class="code-pink">&lt;p&gt;</span><span class="code-black">This is a paragraph.</span><span class="code-pink">&lt;/p&gt;</span><br /><br /><span class="code-pink">&lt;/body&gt;</span><br /><span class="code-pink">&lt;/html&gt;</span></div>
+          </div>
+          <div class="editor-footer">
+            <a href="#" class="try-it-btn">Try it Yourself &raquo;</a>
+          </div>
+        </div>
+
+        <div class="learn-actions slide-up-delayed">
+          <a href="#" class="action-btn action-primary">Learn HTML</a>
+          <a href="#" class="action-btn action-secondary">HTML Reference</a>
+          <a href="#" class="action-btn action-secondary">HTML Certificate</a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== ALL LANGUAGES SECTION ===== -->
+    <section class="all-languages-section fade-in">
+      <div class="all-languages-container slide-up">
+        <h3 class="languages-title">All languages</h3>
+        <div class="languages-grid">
+          <a href="#" class="lang-card">
+            <i class="fa-brands fa-html5 lang-icon" style="color: #e34f26"></i>
+            <h4>HTML</h4>
+            <p>The building blocks of every webpage</p>
+          </a>
+
+          <a href="#" class="lang-card">
+            <i
+              class="fa-brands fa-css3-alt lang-icon"
+              style="color: #1572b6"
+            ></i>
+            <h4>CSS</h4>
+            <p>Style and layout for web pages</p>
+          </a>
+
+          <a href="#" class="lang-card">
+            <i class="fa-brands fa-js lang-icon" style="color: #f7df1e"></i>
+            <h4>JavaScript</h4>
+            <p>Interactive and dynamic web pages</p>
+          </a>
+
+          <a href="#" class="lang-card">
+            <i
+              class="fa-solid fa-database lang-icon"
+              style="color: #336791"
+            ></i>
+            <h4>SQL</h4>
+            <p>Query and manage databases</p>
+          </a>
+
+          <a href="#" class="lang-card">
+            <i class="fa-brands fa-python lang-icon" style="color: #3776ab"></i>
+            <h4>Python</h4>
+            <p>Popular language for web, data & AI</p>
+          </a>
+
+          <a href="#" class="lang-card">
+            <i class="fa-brands fa-java lang-icon" style="color: #f89820"></i>
+            <h4>Java</h4>
+            <p>Object-oriented programming language</p>
+          </a>
+
+          <a href="#" class="lang-card">
+            <span class="lang-icon-text" style="color: #5c6bc0">C</span>
+            <h4>C</h4>
+            <p>A powerful general-purpose language</p>
+          </a>
+
+          <a href="#" class="lang-card">
+            <span class="lang-icon-text" style="color: #00599c">C++</span>
+            <h4>C++</h4>
+            <p>The language behind games & engines</p>
+          </a>
+
+          <a href="#" class="lang-card">
+            <span class="lang-icon-text" style="color: #68217a">C#</span>
+            <h4>C#</h4>
+            <p>Build apps, games and web services</p>
+          </a>
+
+          <a href="#" class="lang-card">
+            <i class="fa-brands fa-php lang-icon" style="color: #777bb4"></i>
+            <h4>PHP</h4>
+            <p>Server-side scripting language</p>
+          </a>
+
+          <a href="#" class="lang-card">
+            <i class="fa-brands fa-react lang-icon" style="color: #61dafb"></i>
+            <h4>React</h4>
+            <p>Build interactive user interfaces</p>
+          </a>
+
+          <a href="#" class="lang-card">
+            <i class="fa-solid fa-server lang-icon" style="color: #00758f"></i>
+            <h4>MySQL</h4>
+            <p>Store and manage relational data</p>
+          </a>
+
+          <a href="#" class="lang-card">
+            <i
+              class="fa-solid fa-file-excel lang-icon"
+              style="color: #217346"
+            ></i>
+            <h4>Excel</h4>
+            <p>Spreadsheets and data</p>
+          </a>
+
+          <a href="#" class="lang-card">
+            <i
+              class="fa-solid fa-network-wired lang-icon"
+              style="color: #0078d4"
+            ></i>
+            <h4>DSA</h4>
+            <p>Data Structures and Algorithms</p>
+          </a>
+
+          <a href="#" class="lang-card wide-card">
+            <div class="wide-card-left">
+              <div class="w3-logo-badge">W3</div>
+            </div>
+            <div class="wide-card-right">
+              <h4>And 40+ more</h4>
+              <p>
+                W3.CSS, TypeScript, Git, Django, NumPy, jQuery, Bootstrap, R,
+                AI, Data Science and many more
+              </p>
+              <span class="browse-link">Browse all tutorials</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATES SECTION ===== -->
+    <section class="certificates-section fade-in">
+      <div class="cert-container slide-up">
+        <div class="cert-left">
+          <span class="cert-eyebrow">CERTIFICATES</span>
+          <h2 class="cert-title">Kickstart your career.</h2>
+          <p class="cert-desc">
+            Get certified by completing a course. Document your skills with a
+            credential trusted by employers since 1999.
+          </p>
+          <div class="cert-buttons">
+            <a href="#" class="cert-btn btn-primary">Get certified</a>
+            <a href="#" class="cert-btn btn-secondary">See all certificates</a>
+          </div>
+        </div>
+
+        <div class="cert-right">
+          <div class="cert-card">
+            <div class="cert-badge">
+              <svg viewBox="0 0 100 100" class="badge-svg">
+                <circle cx="50" cy="50" r="45" fill="#04AA6D" />
+
+                <text
+                  x="50"
+                  y="58"
+                  font-size="34"
+                  font-weight="900"
+                  font-family="Arial, sans-serif"
+                  fill="white"
+                  text-anchor="middle"
+                >
+                  W3
+                </text>
+
+                <path
+                  id="topCurve"
+                  d="M 22 50 A 28 28 0 0 1 78 50"
+                  fill="none"
+                />
+                <path
+                  id="bottomCurve"
+                  d="M 22 50 A 28 28 0 0 0 78 50"
+                  fill="none"
+                />
+
+                <text
+                  fill="white"
+                  font-size="7"
+                  font-weight="600"
+                  font-family="Arial, sans-serif"
+                  letter-spacing="1"
+                >
+                  <textPath
+                    href="#topCurve"
+                    startOffset="50%"
+                    text-anchor="middle"
+                  >
+                    w3schools
+                  </textPath>
+                </text>
+                <text
+                  fill="white"
+                  font-size="7"
+                  font-weight="600"
+                  font-family="Arial, sans-serif"
+                  letter-spacing="1"
+                >
+                  <textPath
+                    href="#bottomCurve"
+                    startOffset="50%"
+                    text-anchor="middle"
+                  >
+                    CERTIFIED 2026
+                  </textPath>
+                </text>
+              </svg>
+            </div>
+            <h4>Certified HTML Developer</h4>
+            <p class="issued-by">Issued by W3Schools</p>
+            <div class="cert-divider"></div>
+            <div class="cert-footer">
+              <i class="fa-solid fa-check" style="color: #04aa6d"></i>
+              <span>Verified credential you can share</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SPACES SECTION ===== -->
+    <section class="spaces-section fade-in">
+      <div class="spaces-container slide-up">
+        <div class="spaces-left">
+          <div class="browser-mockup">
+            <div class="browser-header">
+              <div class="window-controls">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="address-bar">my-portfolio.w3spaces.com</div>
+            </div>
+
+            <div class="browser-body">
+              <div class="spaces-editor">
+                <div class="file-tabs">
+                  <div class="tab active">index.html</div>
+                  <div class="tab">style.css</div>
+                </div>
+                <div class="code-content spaces-code"><span class="code-pink">&lt;h1&gt;</span><span class="code-white">My Portfolio</span><span class="code-pink">&lt;/h1&gt;</span><br /><br /><span class="code-pink">&lt;p&gt;</span><span class="code-white">Built with Spaces.</span><span class="code-pink">&lt;/p&gt;</span><br /><br /><span class="code-pink">&lt;a href=</span><span class="code-yellow">"#"</span><span class="code-pink">&gt;</span><span class="code-white">Say hi</span><span class="code-pink">&lt;/a&gt;</span></div>
+              </div>
+
+              <div class="spaces-preview">
+                <div class="preview-label">PREVIEW</div>
+                <div class="preview-content">
+                  <h1 style="color: #04aa6d; margin: 0 0 10px; font-size: 22px">
+                    My Portfolio
+                  </h1>
+                  <p style="color: #555; margin: 0 0 15px; font-size: 14px">
+                    Built with Spaces.
+                  </p>
+                  <a
+                    href="#"
+                    style="
+                      display: inline-block;
+                      background-color: #04aa6d;
+                      color: white;
+                      padding: 8px 16px;
+                      border-radius: 4px;
+                      text-decoration: none;
+                      font-size: 13px;
+                      font-weight: bold;
+                    "
+                    >Say hi</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="spaces-right">
+          <span class="cert-eyebrow">W3SCHOOLS SPACES</span>
+          <h2 class="cert-title">Build and host websites.</h2>
+          <p class="cert-desc">
+            Code directly in your browser, nothing to install. When you are
+            ready, publish your site with one click.
+          </p>
+          <div class="spaces-features">
+            <span class="feature-item"
+              ><i class="fa-solid fa-check" style="color: #04aa6d"></i> No
+              setup</span
+            >
+            <span class="feature-item"
+              ><i class="fa-solid fa-check" style="color: #04aa6d"></i>
+              Templates to start from</span
+            >
+            <span class="feature-item"
+              ><i class="fa-solid fa-check" style="color: #04aa6d"></i> Hosting
+              included</span
+            >
+          </div>
+          <div class="cert-buttons">
+            <a href="#" class="cert-btn btn-primary">Try Spaces</a>
+            <a href="#" class="cert-btn btn-secondary">Learn more</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRACTICE SECTION ===== -->
+    <section class="practice-section fade-in">
+      <div class="practice-container slide-up">
+        <span class="cert-eyebrow">TEST YOUR SKILLS</span>
+        <h2 class="cert-title">Practice with W3Schools</h2>
+        <p class="practice-desc">
+          Exercises, quizzes and a new coding challenge every week.
+        </p>
+
+        <div class="cert-buttons practice-buttons">
+          <a href="#" class="cert-btn btn-primary">Exercises</a>
+          <a href="#" class="cert-btn btn-secondary">Quizzes</a>
+          <a href="#" class="cert-btn btn-secondary">Weekly problem</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ADVENTURE BANNER SECTION ===== -->
+    <section class="adv-banner-section fade-in">
+      <div class="adv-sky"></div>
+      <div class="adv-ground">
+        <div class="adv-path"></div>
+      </div>
+
+      <div class="adv-banner-container slide-up">
+        <div class="adv-banner-content">
+          <span class="adv-eyebrow">NEW</span>
+          <h2 class="adv-title">Learn in Adventure Mode</h2>
+          <p class="adv-desc">
+            Coding fundamentals as bite-sized lessons and challenges.
+          </p>
+
+          <div class="adv-store-buttons">
+            <a href="#" class="store-btn">
+              <i class="fa-brands fa-apple"></i>
+              <div class="store-text">
+                <span class="store-small">Download on the</span>
+                <span class="store-large">App Store</span>
+              </div>
+            </a>
+            <a href="#" class="store-btn">
+              <i class="fa-brands fa-google-play" style="color: #4caf50"></i>
+              <div class="store-text">
+                <span class="store-small">GET IT ON</span>
+                <span class="store-large">Google Play</span>
+              </div>
+            </a>
+            <a href="#" class="store-btn">
+              <i class="fa-solid fa-desktop"></i>
+              <div class="store-text">
+                <span class="store-small">TRY NOW IN</span>
+                <span class="store-large">Browser</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="adv-scene">
+          <div class="adv-character-wrapper">
+            <img
+              src="https://www.w3schools.com/adventure/img/lynx-7.webp"
+              alt="Lynx Character"
+              class="adv-character"
+            />
+            <div class="adv-speech-bubble">
+              Learn more about<br />Adventure Mode &gt;
+            </div>
+          </div>
+          <img
+            src="https://www.w3schools.com/adventure/img/map/chest.webp"
+            alt="Treasure Chest"
+            class="adv-chest"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER SECTION ===== -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <!-- Top Row -->
+        <div class="footer-top">
+          <div
+            class="footer-logo"
+            style="
+              color: white;
+              font-family: &quot;Arial Black&quot;, sans-serif;
+            "
+          >
+            <div style="font-size: 32px; line-height: 1; letter-spacing: -2px">
+              W<span style="font-size: 20px; vertical-align: top">3</span>
+            </div>
+            <div
+              style="font-size: 12px; font-weight: bold; letter-spacing: 1px"
+            >
+              schools
+            </div>
+          </div>
+          <div class="footer-top-links">
+            <a href="#">PLUS</a>
+            <a href="#">SPACES</a>
+            <a href="#">GET CERTIFIED</a>
+            <a href="#">FOR TEACHERS</a>
+            <a href="#">PRACTICE</a>
+            <a href="#">CONTACT US</a>
+          </div>
+        </div>
+
+        <!-- Grid Links -->
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>Top Tutorials</h4>
+            <a href="#">HTML Tutorial</a>
+            <a href="#">CSS Tutorial</a>
+            <a href="#">JavaScript Tutorial</a>
+            <a href="#">How To Tutorial</a>
+            <a href="#">SQL Tutorial</a>
+            <a href="#">Python Tutorial</a>
+            <a href="#">W3.CSS Tutorial</a>
+            <a href="#">Bootstrap Tutorial</a>
+            <a href="#">PHP Tutorial</a>
+            <a href="#">Java Tutorial</a>
+            <a href="#">C++ Tutorial</a>
+            <a href="#">jQuery Tutorial</a>
+          </div>
+          <div class="footer-col">
+            <h4>Top References</h4>
+            <a href="#">HTML Reference</a>
+            <a href="#">CSS Reference</a>
+            <a href="#">JavaScript Reference</a>
+            <a href="#">SQL Reference</a>
+            <a href="#">Python Reference</a>
+            <a href="#">W3.CSS Reference</a>
+            <a href="#">Bootstrap Reference</a>
+            <a href="#">PHP Reference</a>
+            <a href="#">HTML Colors</a>
+            <a href="#">Java Reference</a>
+            <a href="#">AngularJS Reference</a>
+            <a href="#">jQuery Reference</a>
+          </div>
+          <div class="footer-col">
+            <h4>Top Examples</h4>
+            <a href="#">HTML Examples</a>
+            <a href="#">CSS Examples</a>
+            <a href="#">JavaScript Examples</a>
+            <a href="#">How To Examples</a>
+            <a href="#">SQL Examples</a>
+            <a href="#">Python Examples</a>
+            <a href="#">W3.CSS Examples</a>
+            <a href="#">Bootstrap Examples</a>
+            <a href="#">PHP Examples</a>
+            <a href="#">Java Examples</a>
+            <a href="#">XML Examples</a>
+            <a href="#">jQuery Examples</a>
+          </div>
+          <div class="footer-col">
+            <h4>Get Certified</h4>
+            <a href="#">HTML Certificate</a>
+            <a href="#">CSS Certificate</a>
+            <a href="#">JavaScript Certificate</a>
+            <a href="#">Front End Certificate</a>
+            <a href="#">SQL Certificate</a>
+            <a href="#">Python Certificate</a>
+            <a href="#">PHP Certificate</a>
+            <a href="#">jQuery Certificate</a>
+            <a href="#">Java Certificate</a>
+            <a href="#">C++ Certificate</a>
+            <a href="#">C# Certificate</a>
+            <a href="#">XML Certificate</a>
+          </div>
+        </div>
+
+        <!-- Bottom Row -->
+        <div class="footer-bottom">
+          <div class="footer-social-links">
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-discord"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <span class="footer-sep" style="width: 20px"></span>
+            <a href="#" class="footer-text-link">FORUM</a>
+            <a href="#" class="footer-text-link">ABOUT</a>
+            <a href="#" class="footer-text-link">ACADEMY</a>
+          </div>
+          <div class="footer-disclaimer">
+            <p>
+              W3Schools is optimized for learning and training. Examples might
+              be simplified to improve reading and learning.<br />
+              Tutorials, references, and examples are constantly reviewed to
+              avoid errors, but we cannot warrant full correctness<br />
+              of all content. While using W3Schools, you agree to have read and
+              accepted our <a href="#">terms of use</a>,
+              <a href="#">cookies</a> and <a href="#">privacy policy</a>.
+            </p>
+            <p class="copyright">
+              Copyright 1999-2026 by Refsnes Data. All Rights Reserved.
+              W3Schools is Powered by W3.CSS.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="src/scripts/theme.js" defer></script>
+    <script src="src/scripts/navigation.js" defer></script>
+    <script src="src/scripts/adventure.js" defer></script>
+  </body>
+</html>
