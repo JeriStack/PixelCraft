@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/images/pixelcraft-logo.jpg" alt="PixelCraft Logo" width="160" />
+
 # PixelCraft
 
 Responsive W3Schools learner dashboard and landing experience — **1st Place** winning entry for **ACLC Intramurals 2026: CSO Pixel Craft**, built with zero frameworks or build tools.
@@ -68,7 +70,8 @@ PixelCraft/
 ├── .gitignore                          # OS, editor & temporary file exclusions
 ├── .editorconfig                       # Consistent editor formatting rules
 ├── docs/
-│   └── images/                         # Competition documentation & awarding photos
+│   └── images/                         # Logo, competition documentation & awarding photos
+│       ├── pixelcraft-logo.jpg
 │       ├── pixelcraft-certificate-medal.jpg
 │       ├── pixelcraft-winner-portrait.jpg
 │       └── pixelcraft-winners-group.jpg
