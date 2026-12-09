@@ -10,7 +10,7 @@ Responsive W3Schools learner dashboard and landing experience — **1st Place** 
 ![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
 [![MIT License](https://img.shields.io/badge/License-MIT-3b82f6?style=flat-square)](LICENSE)
 
-[Achievement](#achievement) · [Features](#features) · [Quick Start](#quick-start) · [Structure](#structure)
+[Achievement](#achievement) · [Features](#features) · [Structure](#structure)
 
 </div>
 
@@ -32,16 +32,6 @@ Responsive W3Schools learner dashboard and landing experience — **1st Place** 
 | **Dashboard & Sections** | Progress & XP/streak overview, Adventure App phone mockup, All Languages grid, inline SVG Certificate card, Spaces split editor (`index.html` / `style.css` tabs), Practice launcher, and animated walking Lynx banner. |
 | **Architecture & Stack** | Semantic HTML5, modular CSS3 (14 partials, responsive down to `360px`), 6 scoped ES6 IIFE modules (`defer`), Google Fonts (`Source Sans Pro`), Font Awesome 6, and Open Graph / Twitter metadata. |
 
-## Quick Start
-
-```bash
-git clone https://github.com/JeriStack/PixelCraft.git
-cd PixelCraft
-```
-
-- **Run locally:** Open `index.html` directly in your browser, or serve via `python -m http.server 8000` / `npx serve .`.
-- **GitHub Pages:** In [JeriStack/PixelCraft](https://github.com/JeriStack/PixelCraft), open **Settings → Pages** and deploy from `main` (`/ (root)`).
-
 ## Structure
 
 <details>
@@ -50,7 +40,7 @@ cd PixelCraft
 ```text
 PixelCraft/
 ├── index.html                          # Main entry point (root-level for GitHub Pages)
-├── README.md                           # Project showcase & setup guide
+├── README.md                           # Project showcase & documentation
 ├── LICENSE                             # MIT License
 ├── .gitignore                          # OS, editor & temporary file exclusions
 ├── .editorconfig                       # Consistent editor formatting rules
