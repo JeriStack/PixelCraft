@@ -6,8 +6,19 @@
 ![JavaScript](https://img.shields.io/badge/Vanilla%20JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
-> **1st Place Winning Entry — PixelCraft Challenge**  
+> **1st Place Winning Entry — ACLC Intramurals 2026: CSO Pixel Craft**  
 > A responsive, pixel-focused recreation of the W3Schools learner dashboard and landing experience, built purely with semantic HTML5, modular CSS3, and vanilla JavaScript—no frameworks or build tools required.
+
+---
+
+## Competition Documentation
+
+Awarded **1st Place** during the **ACLC Intramurals 2026 — CSO Pixel Craft** challenge for displaying exceptional skill and creativity in frontend web craftsmanship.
+
+| Certificate & 1st Place Gold Medal | 1st Place Recognition | Awarding with Fellow Winners |
+| :---: | :---: | :---: |
+| ![1st Place Gold Medal and Certificate of Recognition for CSO Pixel Craft](docs/images/pixelcraft-certificate-medal.jpg) | ![Jeril Mark holding the 1st Place Pixel Craft Certificate and Gold Medal](docs/images/pixelcraft-winner-portrait.jpg) | ![CSO Pixel Craft winners holding their certificates and medals](docs/images/pixelcraft-winners-group.jpg) |
+| *ACLC Intramurals 2026: CSO Pixel Craft — 1st Place* | *Certificate of Recognition — Jeril Mark Estinsu* | *Pixel Craft Challenge Awarding* |
 
 ---
 
@@ -37,6 +48,11 @@ PixelCraft/
 ├── LICENSE                             # MIT License
 ├── .gitignore                          # OS, editor & temporary file exclusions
 ├── .editorconfig                       # Consistent formatting settings across editors
+├── docs/
+│   └── images/                         # Competition documentation & awarding photos
+│       ├── pixelcraft-certificate-medal.jpg
+│       ├── pixelcraft-winner-portrait.jpg
+│       └── pixelcraft-winners-group.jpg
 └── src/
     ├── scripts/
     │   ├── theme.js                    # Dark/light theme toggle, theme-color sync & localStorage persistence
@@ -125,5 +141,5 @@ This project is an educational UI clone created for the **PixelCraft Challenge**
 
 ## Author & License
 
-Created by **Jeril Mark** — 1st Place Winner, PixelCraft Challenge.  
+Created by **Jeril Mark Estinsu** — 1st Place Winner, ACLC Intramurals 2026: CSO Pixel Craft.  
 Licensed under the [MIT License](LICENSE).
