@@ -5,32 +5,93 @@
   width: 100%;
   overflow: hidden;
   border-top: 1px solid var(--border-color);
-  min-height: 316px;
-  /* Soft atmospheric horizon blend matching dark & light references */
-  background: linear-gradient(
-    180deg,
-    var(--adv-sky-top) 0%,
-    var(--adv-sky-bottom) 36%,
-    var(--adv-grass-top) 58%,
-    var(--adv-grass-bottom) 100%
-  );
+  min-height: 400px;
+  --adv-sky-horizon: 36%;
+  --adv-grass-horizon: 48%;
+  background-color: var(--adv-grass-bottom);
+  background-image:
+    radial-gradient(
+      ellipse at 78% 43%,
+      rgba(183, 205, 124, 0.18),
+      transparent 30%
+    ),
+    radial-gradient(
+      ellipse at 18% 74%,
+      rgba(8, 17, 12, 0.18),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 72% 3%,
+      rgba(135, 174, 202, 0.1),
+      transparent 42%
+    ),
+    linear-gradient(
+      180deg,
+      var(--adv-sky-top) 0%,
+      var(--adv-sky-bottom) var(--adv-sky-horizon),
+      var(--adv-grass-top) var(--adv-grass-horizon),
+      var(--adv-grass-bottom) 100%
+    );
+}
+
+.adv-banner-section::before {
+  content: "";
+  position: absolute;
+  inset: 36% 0 0;
+  z-index: 1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(
+      ellipse at 12% 28%,
+      rgba(198, 218, 136, 0.08) 0 2px,
+      transparent 3px
+    ),
+    radial-gradient(
+      ellipse at 46% 65%,
+      rgba(8, 16, 11, 0.12),
+      transparent 34%
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 37px,
+      rgba(220, 236, 165, 0.025) 38px,
+      transparent 40px 72px
+    );
+  background-size:
+    86px 52px,
+    100% 100%,
+    100% 100%;
+  opacity: 0.9;
+}
+
+body.light-mode .adv-banner-section::before {
+  opacity: 0.38;
 }
 
 .adv-path {
   position: absolute;
-  bottom: 48px;
+  bottom: 58px;
   left: 0;
   right: 0;
-  height: 22px;
+  height: 30px;
   background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.12),
+      transparent 35%,
+      rgba(0, 0, 0, 0.18)
+    ),
     repeating-linear-gradient(
       90deg,
-      rgba(255, 255, 255, 0.08) 0 8px,
-      transparent 8px 18px
+      rgba(255, 255, 255, 0.06) 0 16px,
+      transparent 16px 33px,
+      rgba(0, 0, 0, 0.14) 33px 36px,
+      transparent 36px 52px
     ),
     var(--adv-path-bg);
-  border-top: 3px dashed var(--adv-path-border);
-  border-bottom: 3px dashed var(--adv-path-border);
+  border-top: 3px solid var(--adv-path-border);
+  border-bottom: 3px solid var(--adv-path-border);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
   z-index: 2;
 }
 
@@ -45,9 +106,9 @@
 .adv-trees {
   position: absolute;
   right: 1.5%;
-  bottom: 66px;
-  width: 390px;
-  height: 150px;
+  bottom: 112px;
+  width: 460px;
+  height: 180px;
 }
 
 .pixel-tree {
@@ -60,8 +121,8 @@
 
 .pixel-tree::before {
   content: "";
-  width: 48px;
-  height: 58px;
+  width: 60px;
+  height: 70px;
   border-radius: 50% 50% 44% 44%;
   background: radial-gradient(
     circle at 35% 28%,
@@ -76,8 +137,8 @@
 
 .pixel-tree::after {
   content: "";
-  width: 13px;
-  height: 17px;
+  width: 16px;
+  height: 20px;
   margin-top: -5px;
   background: #4e342e;
   border-radius: 0 0 3px 3px;
@@ -97,27 +158,27 @@ body.light-mode .pixel-tree::before {
 }
 
 .pt-1 {
-  right: 295px;
+  right: 350px;
   bottom: 8px;
   transform: scale(0.72);
 }
 .pt-2 {
-  right: 235px;
+  right: 280px;
   bottom: 24px;
   transform: scale(0.95);
 }
 .pt-3 {
-  right: 178px;
+  right: 210px;
   bottom: 4px;
   transform: scale(1.08);
 }
 .pt-4 {
-  right: 118px;
+  right: 140px;
   bottom: 36px;
   transform: scale(0.92);
 }
 .pt-5 {
-  right: 54px;
+  right: 65px;
   bottom: 50px;
   transform: scale(1.16);
 }
@@ -130,7 +191,7 @@ body.light-mode .pixel-tree::before {
 .adv-pebbles {
   position: absolute;
   right: 5%;
-  bottom: 12px;
+  bottom: 18px;
   width: 440px;
   height: 28px;
 }
@@ -170,7 +231,7 @@ body.light-mode .pixel-tree::before {
 /* Treasure chest positioned cleanly at the far right end of the path */
 .adv-chest {
   position: absolute;
-  bottom: 28px;
+  bottom: 48px;
   right: 24px;
   width: 58px;
   height: auto;
@@ -188,11 +249,11 @@ body.light-mode .pixel-tree::before {
 .adv-banner-container {
   position: relative;
   z-index: 5;
-  width: 100%;
-  max-width: 1240px;
-  min-height: 316px;
+  width: calc(100% - 48px);
+  max-width: 1480px;
+  min-height: 400px;
   margin: 0 auto;
-  padding: 28px 24px 136px;
+  padding: 36px 0 160px;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -207,7 +268,7 @@ body.light-mode .pixel-tree::before {
 
 .adv-eyebrow {
   color: var(--adv-eyebrow);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -216,7 +277,7 @@ body.light-mode .pixel-tree::before {
 }
 
 .adv-title {
-  font-size: clamp(24px, 3vw, 32px);
+  font-size: clamp(28px, 3vw, 36px);
   font-weight: 800;
   color: var(--adv-title);
   margin: 0 0 6px;
@@ -224,7 +285,7 @@ body.light-mode .pixel-tree::before {
 }
 
 .adv-desc {
-  font-size: 14px;
+  font-size: 16px;
   color: var(--adv-desc);
   margin: 0 0 16px;
   line-height: 1.5;
@@ -232,8 +293,29 @@ body.light-mode .pixel-tree::before {
 
 .adv-store-buttons {
   display: flex;
-  gap: 10px;
+  gap: 14px;
   flex-wrap: wrap;
+}
+
+.adv-store-buttons .store-btn {
+  gap: 12px;
+  min-height: 60px;
+  padding: 10px 16px;
+}
+
+.adv-store-buttons .store-btn i,
+.adv-store-buttons .store-btn-icon {
+  width: 30px;
+  height: 30px;
+  font-size: 30px;
+}
+
+.adv-store-buttons .store-btn-text .small-text {
+  font-size: 10px;
+}
+
+.adv-store-buttons .store-btn-text .large-text {
+  font-size: 16px;
 }
 
 /* Walking Track across the banner path */
@@ -241,7 +323,7 @@ body.light-mode .pixel-tree::before {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: 38px;
+  bottom: 46px;
   height: 96px;
   z-index: 9;
   pointer-events: none;
@@ -309,9 +391,9 @@ body.light-mode .pixel-tree::before {
 .adv-speech-bubble {
   background: #ffffff;
   border: 3px solid #111111;
-  padding: 8px 13px;
+  padding: 10px 16px;
   font-family: "Courier New", Courier, monospace;
-  font-size: 11.5px;
+  font-size: 13px;
   font-weight: 700;
   line-height: 1.35;
   color: #111111;
@@ -439,13 +521,8 @@ body.light-mode .pixel-tree::before {
 @media (max-width: 960px) {
   .adv-banner-section {
     min-height: 390px;
-    background: linear-gradient(
-      180deg,
-      var(--adv-sky-top) 0%,
-      var(--adv-sky-bottom) 46%,
-      var(--adv-grass-top) 64%,
-      var(--adv-grass-bottom) 100%
-    );
+    --adv-sky-horizon: 46%;
+    --adv-grass-horizon: 54%;
   }
 
   .adv-banner-container {
@@ -509,6 +586,13 @@ body.light-mode .pixel-tree::before {
   .adv-store-buttons .store-btn {
     padding: 7px 11px;
     min-height: 42px;
+  }
+
+  .adv-store-buttons .store-btn i,
+  .adv-store-buttons .store-btn-icon {
+    width: 24px;
+    height: 24px;
+    font-size: 24px;
   }
 }
 
