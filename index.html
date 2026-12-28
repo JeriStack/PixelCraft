@@ -13,7 +13,9 @@
       content="W3Schools clone, PixelCraft, HTML, CSS, JavaScript, Python, SQL, coding tutorials, interactive code editor, web development"
     />
     <meta name="author" content="Jeril Mark Estinsu" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="theme-color" content="#0d1721" />
+    <link rel="canonical" href="https://jeristack.github.io/PixelCraft/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://jeristack.github.io/PixelCraft/" />
     <meta property="og:site_name" content="PixelCraft — W3Schools Clone" />
@@ -30,6 +32,9 @@
       property="og:image"
       content="https://jeristack.github.io/PixelCraft/docs/images/pixelcraft-logo.jpg"
     />
+    <meta property="og:image:alt" content="PixelCraft geometric code logo" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="1024" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
@@ -43,19 +48,25 @@
       name="twitter:image"
       content="https://jeristack.github.io/PixelCraft/docs/images/pixelcraft-logo.jpg"
     />
+    <meta name="twitter:image:alt" content="PixelCraft geometric code logo" />
     <link
       rel="icon"
       type="image/svg+xml"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2304AA6D'/%3E%3Ctext x='32' y='43' font-family='Arial,Helvetica,sans-serif' font-size='28' font-weight='900' fill='%23FFFFFF' text-anchor='middle'%3EW3%3C/text%3E%3C/svg%3E"
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="src/styles/main.css" />
     <link
       href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap"
       rel="stylesheet"
+      referrerpolicy="no-referrer"
     />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
     />
   </head>
   <body id="top">
@@ -65,7 +76,7 @@
       <div class="nav-left desktop-flex">
         <a href="#top" class="logo" aria-label="W3Schools Home">
           <img
-            src="https://upload.wikimedia.org/wikipedia/commons/a/a0/W3Schools_logo.svg"
+            src="assets/images/w3schools-logo.svg"
             alt="W3Schools Logo"
           />
         </a>
@@ -164,7 +175,7 @@
         <a href="#certificates" class="nav-link">Upgrade</a>
         <a href="#adventure-app" class="app-promo-pill">
           <img
-            src="https://pathfinder.w3schools.com/pathfinder/league/assets/images/companion/base/base_lynx.svg"
+            src="assets/images/base-lynx.svg"
             alt=""
           />
           <span class="app-promo-text">
@@ -185,7 +196,7 @@
           aria-controls="profile-popover"
         >
           <img
-            src="https://pathfinder.w3schools.com/pathfinder/league/assets/images/companion/base/base_lynx.svg"
+            src="assets/images/base-lynx.svg"
             alt="Profile"
           />
           <span class="avatar-caret-wrapper" aria-hidden="true">
@@ -199,7 +210,7 @@
         <div class="mobile-nav-left">
           <a href="#top" class="logo" aria-label="W3Schools Home">
             <img
-              src="https://upload.wikimedia.org/wikipedia/commons/a/a0/W3Schools_logo.svg"
+              src="assets/images/w3schools-logo.svg"
               alt="W3Schools Logo"
             />
           </a>
@@ -237,7 +248,7 @@
             aria-label="W3Schools Adventure App"
           >
             <img
-              src="https://pathfinder.w3schools.com/pathfinder/league/assets/images/companion/base/base_lynx.svg"
+              src="assets/images/base-lynx.svg"
               alt="Promo"
             />
           </a>
@@ -258,7 +269,7 @@
             aria-controls="profile-popover"
           >
             <img
-              src="https://www.w3schools.com/adventure/img/mascot-lynx.png"
+              src="assets/images/mascot-lynx.png"
               alt="Profile"
             />
             <span class="avatar-caret-wrapper" aria-hidden="true">
@@ -338,7 +349,7 @@
     >
       <div class="profile-popover-header">
         <img
-          src="https://pathfinder.w3schools.com/pathfinder/league/assets/images/companion/base/base_lynx.svg"
+          src="assets/images/base-lynx.svg"
           alt=""
         />
         <div>
@@ -501,7 +512,7 @@
             <h1>
               Hi, Jeril Mark
               <img
-                src="https://pathfinder.w3schools.com/pathfinder/league/assets/images/companion/base/base_lynx.svg"
+                src="assets/images/base-lynx.svg"
                 alt="Lynx Avatar"
                 class="greeting-avatar"
               />
@@ -625,7 +636,7 @@
               data-toast="W3Schools Adventure App is available on Google Play (UI Demo)"
             >
               <img
-                src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg"
+                src="assets/images/google-play-arrow.svg"
                 alt="Google Play"
                 class="store-btn-icon"
               />
@@ -700,7 +711,7 @@
 
               <div class="game-map">
                 <img
-                  src="https://www.w3schools.com/adventure/img/screen-map.png"
+                  src="assets/images/screen-map.png"
                   alt="Game Map"
                   class="game-map-img"
                 />
@@ -741,7 +752,7 @@
             <!-- Lynx Mascot -->
             <img
               class="hero-mascot floating"
-              src="https://www.w3schools.com/adventure/img/mascot-lynx.png"
+              src="assets/images/mascot-lynx.png"
               alt="W3Schools Mascot Lynx"
             />
           </div>
@@ -1388,7 +1399,7 @@
               data-toast="W3Schools Adventure Mode is available on Google Play (UI Demo)"
             >
               <img
-                src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg"
+                src="assets/images/google-play-arrow.svg"
                 alt="Google Play"
                 class="store-btn-icon"
               />
@@ -1442,7 +1453,7 @@
           aria-label="Interactive Lynx character — click to jump and change direction"
         >
           <img
-            src="https://www.w3schools.com/adventure/img/lynx-7.webp"
+            src="assets/images/lynx-7.webp"
             alt="Lynx Character"
             class="adv-character"
           />
@@ -1453,7 +1464,7 @@
       </div>
 
       <img
-        src="https://www.w3schools.com/adventure/img/map/chest.webp"
+        src="assets/images/chest.webp"
         alt="Treasure Chest"
         class="adv-chest"
       />

@@ -70,6 +70,15 @@ PixelCraft/
 ├── LICENSE                             # All Rights Reserved notice (showcase only)
 ├── .gitignore                          # OS, editor & temporary file exclusions
 ├── .editorconfig                       # Consistent editor formatting rules
+├── assets/
+│   └── images/                         # Localized UI icons, sprites & Adventure assets
+│       ├── base-lynx.svg
+│       ├── chest.webp
+│       ├── google-play-arrow.svg
+│       ├── lynx-7.webp
+│       ├── mascot-lynx.png
+│       ├── screen-map.png
+│       └── w3schools-logo.svg
 ├── docs/
 │   └── images/                         # Logo, competition documentation & awarding photos
 │       ├── pixelcraft-logo.jpg
