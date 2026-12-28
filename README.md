@@ -6,13 +6,14 @@
 
 Responsive W3Schools learner dashboard and landing experience — **1st Place** winning entry for **ACLC Intramurals 2026: CSO Pixel Craft**, built with zero frameworks or build tools.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-04AA6D?style=flat-square&logo=githubpages&logoColor=white)](https://jeristack.github.io/PixelCraft/)
 ![1st Place](https://img.shields.io/badge/CSO%20Pixel%20Craft-1st%20Place-04AA6D?style=flat-square&logo=trophy&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
 [![All Rights Reserved](https://img.shields.io/badge/All%20Rights%20Reserved-Showcase%20Only-64748b?style=flat-square)](LICENSE)
 
-[Achievement](#achievement) · [Features](#features) · [Structure](#structure)
+[Live Demo](https://jeristack.github.io/PixelCraft/) · [Achievement](#achievement) · [Features](#features) · [Structure](#structure)
 
 </div>
 
