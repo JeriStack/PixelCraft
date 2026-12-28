@@ -10,7 +10,7 @@ Responsive W3Schools learner dashboard and landing experience — **1st Place** 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
-[![MIT License](https://img.shields.io/badge/License-MIT-3b82f6?style=flat-square)](LICENSE)
+[![All Rights Reserved](https://img.shields.io/badge/All%20Rights%20Reserved-Showcase%20Only-64748b?style=flat-square)](LICENSE)
 
 [Achievement](#achievement) · [Features](#features) · [Structure](#structure)
 
@@ -66,7 +66,7 @@ Responsive W3Schools learner dashboard and landing experience — **1st Place** 
 PixelCraft/
 ├── index.html                          # Main entry point (root-level for GitHub Pages)
 ├── README.md                           # Project showcase & documentation
-├── LICENSE                             # MIT License
+├── LICENSE                             # All Rights Reserved notice (showcase only)
 ├── .gitignore                          # OS, editor & temporary file exclusions
 ├── .editorconfig                       # Consistent editor formatting rules
 ├── docs/
@@ -110,8 +110,9 @@ PixelCraft/
 
 <div align="center">
 
+*Publicly displayed as a portfolio & competition showcase only — not open source. All rights reserved; do not copy, redistribute, or reuse without written permission.*  
 *Educational UI recreation inspired by W3Schools — not affiliated with or endorsed by Refsnes Data.*
 
-Built by **Jeril Mark Estinsu** · [MIT License](LICENSE)
+Built by **Jeril Mark Estinsu** · [All Rights Reserved](LICENSE)
 
 </div>
